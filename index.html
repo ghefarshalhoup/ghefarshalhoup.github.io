@@ -106,7 +106,7 @@
     /* Generous story scroll track (breathing space for narration, chapter gates & quiet final void) */
     .scroll-track {
       position: relative;
-      height: 1260vh; /* 1100vh of story, stretched by STRETCHES, plus one screen */
+      height: 1393vh; /* 1100vh of story, stretched by STRETCHES, plus one screen */
       width: 100%;
       z-index: 2;
       pointer-events: none;
@@ -395,7 +395,8 @@
     }
 
     .hero-name { font-size: clamp(3.4rem, min(10.4vw, 21vh), 12rem); }
-    .hero-words { font-size: clamp(3.3rem, min(9.4vw, 18.5vh), 11rem); line-height: 0.98; }
+    :root { --words-size: clamp(3.3rem, min(9.4vw, 18.5vh), 11rem); }
+    .hero-words { font-size: var(--words-size); line-height: 0.98; }
     .hero-words span[data-roll] { display: block; }
     #scene-hero .hero-lockup { margin-bottom: 19vh; }
 
@@ -428,6 +429,10 @@
     }
 
     .hero-dust-sub {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: calc(50% + var(--words-size) * 1.1 + clamp(0.5rem, 1.6vh, 1.1rem)); /* two lines are centred; 1.1 clears the tail of the y */
       font-family: var(--font-mono);
       font-size: clamp(11px, 1.05vw, 13px);
       font-weight: 400;
@@ -473,6 +478,7 @@
     }
 
     .narration-line {
+      text-wrap: balance; /* no single word left on the last line */
       max-width: min(1040px, 88vw);
       font-family: var(--font-display);
       font-weight: 300;
@@ -712,18 +718,10 @@
       -webkit-user-select: text;
     }
 
-    .skills-wrap h2 {
-      font-size: clamp(2.5rem, 4.6vw, 4.15rem);
-      margin-bottom: clamp(2rem, 4vh, 3.2rem);
-      text-align: center;
-    }
-
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: clamp(1.6rem, 2.8vw, 2.8rem);
-      border-top: 1px solid rgba(220, 238, 248, 0.22);
-      padding-top: clamp(1.8rem, 3.2vh, 2.6rem);
     }
 
     .skill-heading {
@@ -1526,9 +1524,7 @@
         padding-top: clamp(4.2rem, 8.5vh, 5.8rem);
       }
       .scroll-cue { bottom: 5.2rem; }
-      #scene-hero-sub {
-        padding-bottom: 6.4rem;
-      }
+      .hero-dust-sub { letter-spacing: 0.16em; }
       #scene-projects {
         padding: 4.6rem 1rem 5.2rem;
       }
@@ -1663,9 +1659,9 @@
     <button class="header-wordmark" type="button" data-jump="0">G. SHALHOUP</button>
     <nav class="header-nav" aria-label="Primary Navigation">
       <button type="button" data-jump="0.842">Projects</button>
-      <button type="button" id="openIndexBtn">Index</button>
       <a id="headerCvLink" href="./cv/Ghefar-Shalhoup-CV.pdf" download>CV</a>
       <a id="headerGithubLink" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <button type="button" id="openIndexBtn">Index</button>
     </nav>
   </header>
 
@@ -1675,7 +1671,7 @@
     <div class="rail-fill" id="railFill"></div>
     <button class="chapter-node active" type="button" data-jump="0.0" aria-label="Hero"><span class="node-label">Hero</span></button>
     <button class="chapter-node" type="button" data-jump="0.352" aria-label="Damascus"><span class="node-label">Damascus</span></button>
-    <button class="chapter-node" type="button" data-jump="0.556" aria-label="Berlin"><span class="node-label">Berlin</span></button>
+    <button class="chapter-node" type="button" data-jump="0.556" aria-label="Germany"><span class="node-label">Germany</span></button>
     <button class="chapter-node" type="button" data-jump="0.764" aria-label="Skills"><span class="node-label">Skills</span></button>
     <button class="chapter-node" type="button" data-jump="0.842" aria-label="Projects"><span class="node-label">Projects</span></button>
     <button class="chapter-node" type="button" data-jump="0.985" aria-label="Contact"><span class="node-label">Contact</span></button>
@@ -1702,59 +1698,68 @@
 
     <!-- 00b · Hero Beat 2: Subtitle beneath Intelligence / Creativity -->
     <section class="scene" id="scene-hero-sub" aria-label="Focus">
-      <p class="hero-dust-sub">Data — AI — Production Apps</p>
+      <p class="hero-dust-sub">Data · AI · Production Apps</p>
     </section>
 
     <!-- 01a · Void Narration 1 (Pure stardust void — zero door visible!) -->
     <section class="scene scene-narration" id="scene-void-1" aria-label="Introduction">
-      <p class="narration-line">I craft reliable and smart systems.</p>
+      <p class="narration-line">I deliver intelligent software built for the real world.</p>
     </section>
 
     <!-- 01b · Void Narration 2 -->
     <section class="scene scene-narration" id="scene-void-2" aria-label="Story Lead">
-      <p class="narration-line quiet-lead">Here’s my story.</p>
+      <p class="narration-line quiet-lead">Here’s how I got here.</p>
     </section>
 
     <!-- 02a · Gate 1 Approach: Damascus (glides from right into dead-center after text clears) -->
     <section class="scene scene-gate-label" id="scene-gate-damascus" aria-label="Damascus Gate 2017 to 2024">
       <div class="gate-header">
         <h2>Damascus</h2>
-        <span class="gate-period warm">2017 – 2024</span>
+        <span class="gate-period warm">2017–2024</span>
       </div>
     </section>
 
     <!-- 02b · Damascus Beat 1 (Pure centered sentence, zero door!) -->
     <section class="scene scene-chapter-beat" id="scene-damascus-1" aria-label="Damascus University">
-      <p class="narration-line">I studied IT Engineering, majoring in AI at Damascus University.</p>
+      <p class="narration-line">I earned my degree in IT Engineering at Damascus University, specializing in AI.</p>
     </section>
 
     <!-- 02c · Damascus Beat 2 (Pure centered sentence, zero door!) -->
     <section class="scene scene-chapter-beat" id="scene-damascus-2" aria-label="Tatweer Experience">
-      <p class="narration-line">Meanwhile, I worked as a full-stack developer at Tatweer.</p>
+      <p class="narration-line">Meanwhile, I put theory into practice as a full-stack developer at Tatweer.</p>
+    </section>
+
+    <!-- 02d · Damascus Beat 3: why Germany -->
+    <section class="scene scene-chapter-beat" id="scene-damascus-3" aria-label="Moving to Germany">
+      <p class="narration-line">I wanted to go deeper into AI and software engineering, so I moved to Germany.</p>
     </section>
 
     <!-- 03a · Gate 2 Approach: Berlin (mirrors Damascus — glides from left into dead-center) -->
-    <section class="scene scene-gate-label" id="scene-gate-berlin" aria-label="Berlin Gate 2025 to Present">
+    <section class="scene scene-gate-label" id="scene-gate-berlin" aria-label="Germany Gate 2025 to Present">
       <div class="gate-header">
-        <h2>Berlin</h2>
-        <span class="gate-period">2025 – Present</span>
+        <h2>Germany</h2>
+        <span class="gate-period">2025–Present</span>
       </div>
     </section>
 
     <!-- 03b · Berlin Beat 1 (Pure centered sentence, zero door!) -->
     <section class="scene scene-chapter-beat" id="scene-berlin-1" aria-label="BTU AI Masters">
-      <p class="narration-line">Now I’m doing my Master’s in AI at BTU in Cottbus.</p>
+      <p class="narration-line">Now I’m doing my Master’s in AI at BTU.</p>
     </section>
 
     <!-- 03c · Berlin Beat 2 (Pure centered sentence, zero door!) -->
     <section class="scene scene-chapter-beat" id="scene-berlin-2" aria-label="IMMORISE Experience">
-      <p class="narration-line">And I built production AI agents at IMMORISE.</p>
+      <p class="narration-line">And I built a production AI agent at IMMORISE, helping customers manage their properties.</p>
     </section>
 
     <!-- 04 · Now, my skills are (Sits cleanly in the upper void right after the upward climb — zero doors!) -->
-    <section class="scene" id="scene-skills" aria-label="Now my skills are">
+    <section class="scene scene-narration" id="scene-skills-line" aria-label="Skills introduction">
+      <p class="narration-line">The tools behind my work.</p>
+    </section>
+
+    <section class="scene" id="scene-skills" aria-label="Skills">
       <div class="skills-wrap">
-        <h2 class="display">Now, my skills are</h2>
+        <h2 class="sr-only">Skills</h2>
         <div class="skills-grid">
           <div>
             <h3 class="skill-heading">AI Engineering</h3>
@@ -1891,7 +1896,7 @@
       <div class="drawer-links-list">
         <button class="drawer-jump" type="button" data-jump="0.0">Hero</button>
         <button class="drawer-jump" type="button" data-jump="0.352">Damascus</button>
-        <button class="drawer-jump" type="button" data-jump="0.556">Berlin</button>
+        <button class="drawer-jump" type="button" data-jump="0.556">Germany</button>
         <button class="drawer-jump" type="button" data-jump="0.764">Skills</button>
         <button class="drawer-jump" type="button" data-jump="0.842">Projects</button>
         <button class="drawer-jump" type="button" data-jump="0.985">Contact</button>
@@ -1965,11 +1970,11 @@
       chapters: {
         damascus: {
           title: 'Damascus',
-          period: '2017 – 2024'
+          period: '2017–2024'
         },
         berlin: {
-          title: 'Berlin',
-          period: '2025 – Present'
+          title: 'Germany',
+          period: '2025–Present'
         }
       },
 
@@ -2236,7 +2241,9 @@
       // these two functions convert between story position and scroll position.
       const STRETCHES = [
         { from: 0.170, to: 0.296, scale: 1.6 },  // the dust settles, an empty beat, then the first two lines
-        { from: 0.692, to: 0.724, scale: 0.35 }  // the quiet climb
+        { from: 0.394, to: 0.504, scale: 1.55 }, // three Damascus lines
+        { from: 0.692, to: 0.702, scale: 0.35 }, // the quiet climb
+        { from: 0.702, to: 0.794, scale: 1.5 }   // the skills line, then the skills
       ];
       const SCROLL_SPAN = STRETCHES.reduce((sum, w) => sum + (w.to - w.from) * (w.scale - 1), 1);
       function storyToScroll(story) {
@@ -2695,14 +2702,16 @@
         { id: 'scene-void-2',        s: 0.268, fi: 0.277, fo: 0.287, e: 0.296, interactive: false, selectable: true  },
         // Damascus Gate appears ONLY AFTER scene-void-2 ends (p >= 0.298), gliding from right -> center
         { id: 'scene-gate-damascus', s: 0.328, fi: 0.342, fo: 0.364, e: 0.378, interactive: false, selectable: false },
-        { id: 'scene-damascus-1',    s: 0.394, fi: 0.410, fo: 0.430, e: 0.446, interactive: false, selectable: true  },
-        { id: 'scene-damascus-2',    s: 0.450, fi: 0.466, fo: 0.486, e: 0.502, interactive: false, selectable: true  },
-        // Berlin Gate appears ONLY AFTER scene-damascus-2 ends (p >= 0.504), gliding from left -> center
+        { id: 'scene-damascus-1',    s: 0.394, fi: 0.404, fo: 0.418, e: 0.428, interactive: false, selectable: true  },
+        { id: 'scene-damascus-2',    s: 0.431, fi: 0.441, fo: 0.455, e: 0.465, interactive: false, selectable: true  },
+        { id: 'scene-damascus-3',    s: 0.468, fi: 0.478, fo: 0.492, e: 0.502, interactive: false, selectable: true  },
+        // Berlin Gate appears ONLY AFTER scene-damascus-3 ends (p >= 0.504), gliding from left -> center
         { id: 'scene-gate-berlin',   s: 0.532, fi: 0.546, fo: 0.568, e: 0.582, interactive: false, selectable: false },
         { id: 'scene-berlin-1',      s: 0.598, fi: 0.612, fo: 0.630, e: 0.644, interactive: false, selectable: true  },
         { id: 'scene-berlin-2',      s: 0.648, fi: 0.662, fo: 0.680, e: 0.696, interactive: false, selectable: true  },
-        // 0.696 -> 0.722 (scrolled at 0.35x length, see STRETCHES): Pure visual upward camera ascent through stardust into the upper plane!
-        { id: 'scene-skills',        s: 0.722, fi: 0.738, fo: 0.778, e: 0.794, interactive: false, selectable: true  },
+        // 0.696 -> 0.704 (see STRETCHES): Pure visual upward camera ascent through stardust into the upper plane!
+        { id: 'scene-skills-line',   s: 0.704, fi: 0.714, fo: 0.728, e: 0.738, interactive: false, selectable: true  },
+        { id: 'scene-skills',        s: 0.742, fi: 0.752, fo: 0.778, e: 0.794, interactive: false, selectable: true  },
         // Project Gates appear ONLY AFTER scene-skills fades out (p >= 0.794)!
         { id: 'scene-projects',      s: 0.806, fi: 0.824, fo: 0.866, e: 0.882, interactive: true,  selectable: false },
         // 0.882 -> 0.964: Long pure silent void with distant horizon light slowly growing
