@@ -141,7 +141,7 @@
       border: none;
       color: inherit;
       font-family: var(--font-mono);
-      font-size: 11.5px;
+      font-size: 12px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       text-decoration: none;
@@ -214,7 +214,7 @@
       cursor: pointer;
       color: var(--ink-ice-faint);
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 12px;
       letter-spacing: 0.14em;
       transition: color 0.3s ease;
     }
@@ -242,7 +242,7 @@
       right: 36px;
       white-space: nowrap;
       font-family: var(--font-mono);
-      font-size: 10.5px;
+      font-size: 12px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--ink-ice-muted);
@@ -307,7 +307,7 @@
     .kicker {
       display: block;
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 12px;
       letter-spacing: 0.24em;
       text-transform: uppercase;
       color: var(--ink-ice-faint);
@@ -339,7 +339,7 @@
       border-bottom: 1px solid rgba(220, 238, 248, 0.42);
       color: var(--ink-ice);
       font-family: var(--font-mono);
-      font-size: 10.5px;
+      font-size: 12px;
       letter-spacing: 0.19em;
       text-transform: uppercase;
       padding: 0.5rem 0;
@@ -434,7 +434,7 @@
       right: 0;
       top: calc(50% + var(--words-size) * 1.1 + clamp(0.5rem, 1.6vh, 1.1rem)); /* two lines are centred; 1.1 clears the tail of the y */
       font-family: var(--font-mono);
-      font-size: clamp(11px, 1.05vw, 13px);
+      font-size: clamp(12px, 1.05vw, 13px);
       font-weight: 400;
       letter-spacing: 0.28em;
       text-transform: uppercase;
@@ -452,7 +452,7 @@
       align-items: center;
       gap: 0.55rem;
       font-family: var(--font-mono);
-      font-size: 10.5px;
+      font-size: 12px;
       letter-spacing: 0.24em;
       text-transform: uppercase;
       color: rgba(233, 242, 248, 0.68);
@@ -529,7 +529,7 @@
       display: block;
       font-family: var(--font-mono);
       font-variant-numeric: tabular-nums;
-      font-size: 11.5px;
+      font-size: 12px;
       letter-spacing: 0.24em;
       text-transform: uppercase;
       color: var(--mineral-cyan);
@@ -612,7 +612,7 @@
       border-bottom: 1px solid transparent;
       color: var(--ink-ice-faint);
       font-family: var(--font-mono);
-      font-size: 11.5px;
+      font-size: 12px;
       letter-spacing: 0.15em;
       text-transform: uppercase;
       padding: 0.6rem 0.25rem;
@@ -689,7 +689,7 @@
     .portal-sub {
       display: block;
       font-family: var(--font-mono);
-      font-size: 10.5px;
+      font-size: 12px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--mineral-cyan);
@@ -726,7 +726,7 @@
 
     .skill-heading {
       font-family: var(--font-mono);
-      font-size: clamp(11px, 0.85vw, 12.5px);
+      font-size: clamp(12px, 0.85vw, 12.5px);
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--mineral-cyan);
@@ -787,7 +787,7 @@
       color: #ffffff;
       border: 1px solid var(--ink-charcoal);
       font-family: var(--font-mono);
-      font-size: 11.5px;
+      font-size: 12px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       text-decoration: none;
@@ -810,7 +810,7 @@
       color: var(--ink-charcoal);
       border: 1px solid rgba(17, 24, 32, 0.32);
       font-family: var(--font-mono);
-      font-size: 11.5px;
+      font-size: 12px;
       letter-spacing: 0.14em;
       text-decoration: none;
       padding: 0.85rem 1.35rem;
@@ -841,7 +841,7 @@
       color: var(--ink-charcoal);
       font-family: var(--font-mono);
       font-variant-numeric: tabular-nums;
-      font-size: 11.5px;
+      font-size: 12px;
       letter-spacing: 0.14em;
       padding: 0.6rem 0;
       min-height: 44px;
@@ -860,7 +860,7 @@
       display: block;
       min-height: 1.2rem;
       font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 12px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--accent-slate);
@@ -878,7 +878,7 @@
       border: none;
       color: rgba(17, 24, 32, 0.62);
       font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 12px;
       letter-spacing: 0.24em;
       text-transform: uppercase;
       cursor: pointer;
@@ -981,6 +981,7 @@
     }
 
     .case-view.open {
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
       opacity: 1;
       visibility: visible;
       pointer-events: auto;
@@ -1009,7 +1010,7 @@
       border: none;
       color: var(--cw-text);
       font-family: var(--font-mono);
-      font-size: 10.5px;
+      font-size: 12px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       text-decoration: none;
@@ -1037,7 +1038,7 @@
       border-bottom: 1px solid transparent;
       color: var(--cw-faint);
       font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 12px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       cursor: pointer;
@@ -1082,7 +1083,7 @@
       margin: 1.5rem 0 0.75rem;
       font-family: var(--font-mono);
       font-weight: 400;
-      font-size: 11px;
+      font-size: 12px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--cw-faint);
@@ -1263,7 +1264,7 @@
       border: 1px solid var(--cw-border);
       color: var(--cw-text);
       font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 12px;
       letter-spacing: 0.22em;
       text-transform: uppercase;
       padding: 0.72rem 1.4rem;
@@ -1283,7 +1284,7 @@
       background: var(--ink-charcoal);
       color: #ffffff;
       font-family: var(--font-mono);
-      font-size: 10.5px;
+      font-size: 12px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       text-decoration: none;
@@ -1303,7 +1304,7 @@
       background: #ffffff;
       color: var(--ink-charcoal);
       font-family: var(--font-mono);
-      font-size: 10.5px;
+      font-size: 12px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       text-decoration: none;
@@ -1374,7 +1375,7 @@
       border: none;
       color: var(--ink-charcoal);
       font-family: var(--font-mono);
-      font-size: 11.5px;
+      font-size: 12px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       cursor: pointer;
@@ -1384,7 +1385,7 @@
 
     .drawer-section-title {
       font-family: var(--font-mono);
-      font-size: 9.5px;
+      font-size: 12px;
       letter-spacing: 0.22em;
       text-transform: uppercase;
       color: var(--ink-slate);
@@ -1413,7 +1414,7 @@
 
     .drawer-proj-btn span {
       font-family: var(--font-mono);
-      font-size: 9.5px;
+      font-size: 12px;
       letter-spacing: 0.12em;
       color: var(--accent-slate);
     }
@@ -1430,7 +1431,7 @@
       text-align: left;
       color: var(--ink-charcoal);
       font-family: var(--font-mono);
-      font-size: 11.5px;
+      font-size: 12px;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       padding: 0.65rem 0;
@@ -1456,8 +1457,8 @@
       }
       .site-header button,
       .site-header a {
-        font-size: 10px;
-        letter-spacing: 0.11em;
+        font-size: 12px;
+        letter-spacing: 0.03em;
         white-space: nowrap;
         padding: 0.5rem 0.2rem;
       }
@@ -1501,8 +1502,8 @@
         position: static;
         opacity: 0.65;
         transform: none;
-        font-size: 9px;
-        letter-spacing: 0.08em;
+        font-size: 12px;
+        letter-spacing: 0;
       }
       .chapter-node.active .node-label {
         opacity: 1;
@@ -1567,7 +1568,7 @@
         letter-spacing: 0.08em;
       }
       .switch-pill {
-        font-size: clamp(9px, 2.6vw, 10px);
+        font-size: 12px;
         letter-spacing: 0.02em;
         white-space: nowrap;
       }
@@ -1632,10 +1633,349 @@
         order: -1;
       }
       .proj-tab {
-        font-size: clamp(9px, 2.6vw, 10.5px);
-        letter-spacing: 0.02em;
+        font: 400 13px/1.2 var(--font-sans);
+        letter-spacing: 0;
+        text-transform: none;
         white-space: nowrap;
       }
+    }
+
+    /* ================================================================
+       THE CHOICE on the first screen, and the 2D path behind it
+       ================================================================ */
+    .choice {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 67%;
+      width: max-content;
+      margin: -25px auto 0;
+      display: flex;
+      border: 1px solid rgba(233, 242, 248, 0.42);
+      border-radius: 999px;
+      background: rgba(4, 6, 9, 0.74);
+      transition: border-color 0.4s ease;
+      animation: heroIn2 1.4s 1.1s ease both;
+    }
+    @keyframes heroIn2 { from { opacity: 0; } to { opacity: 1; } }
+    .choice:hover { border-color: rgba(233, 242, 248, 0.75); }
+    .choice button {
+      display: flex;
+      align-items: center;
+      min-height: 50px;
+      padding: 0 1.5rem;
+      border: 0;
+      border-radius: 999px;
+      background: none;
+      color: rgba(233, 242, 248, 0.82);
+      font: 400 15px/1 var(--font-mono);
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: background 0.4s ease, color 0.4s ease;
+    }
+    .choice button[aria-pressed="true"] { background: #eef5f9; color: #0a0f14; }
+    .choice button:hover:not([aria-pressed="true"]) { color: #fff; }
+    .choice .more {
+      display: grid;
+      grid-template-columns: 0fr;
+      transition: grid-template-columns 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .choice .more > span {
+      min-width: 0;
+      overflow: hidden;
+      white-space: nowrap;
+      font: 400 15px/1.5 var(--font-sans);
+      letter-spacing: 0;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+    .choice .more > span::before { content: ''; display: inline-block; width: 0.85rem; }
+    @media (hover: hover) {
+      .choice button:hover .more, .choice button:focus-visible .more { grid-template-columns: 1fr; }
+      .choice button:hover .more > span, .choice button:focus-visible .more > span { opacity: 1; transition-delay: 0.12s; }
+    }
+    /* no hover on touch screens: both descriptions stay open */
+    @media (hover: none) {
+      .choice { border-radius: 18px; }
+      .choice button { flex-direction: column; justify-content: center; gap: 5px; min-height: 62px; padding: 0 1.1rem; border-radius: 17px; }
+      .choice .more { grid-template-columns: 1fr; }
+      .choice .more > span { opacity: 1; font-size: 13px; }
+      .choice .more > span::before { content: none; }
+    }
+
+    /* the same choice again, small, in the header once the first screen is gone */
+    .site-header:not(.on-light) .view-switch { background: rgba(0, 0, 0, 0.78); }
+    .site-header .view-switch { border: 1px solid currentColor; border-radius: 999px; min-height: 32px; padding: 0 0.95rem; transition: opacity 0.4s ease, visibility 0.4s; }
+    .site-header:not(.past-hero) .view-switch { opacity: 0; visibility: hidden; }
+    .site-header .header-nav [aria-current="true"] { opacity: 1; text-decoration: underline; text-underline-offset: 7px; text-decoration-thickness: 1px; }
+    .wm-short { display: none; }
+    /* the first screen is the same for both; the page's own menu fades in after it */
+    body:not(.is-flat) .flat-only, body.is-flat .index-drawer .story-only { display: none !important; }
+    body.is-flat .site-header:not(.past-hero) .flat-only, body.is-flat .past-hero .story-only { display: none !important; }
+    @media (min-width: 761px) { body.is-flat .past-hero #openIndexBtn { display: none; } } /* the menu itself names every section */
+    body.is-flat .past-hero .header-nav { animation: heroIn2 0.7s ease; }
+    /* how far down the page you are */
+    .site-header::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: currentColor; transform: scaleX(var(--read, 0)); transform-origin: 0 50%; opacity: 0; }
+    body.is-flat .site-header.past-hero::after { opacity: 0.85; }
+    body.is-flat .drawer-jump[data-jump="0.764"] { order: 1; }
+    body.is-flat .drawer-jump[data-jump="0.985"] { order: 2; }
+    @media (max-width: 350px) { .site-header #headerCvLink { display: none; } }
+    @media (max-width: 1100px) { .site-header .header-nav { gap: 0.9rem; } body.is-flat .site-header .header-nav button, body.is-flat .site-header .header-nav a { letter-spacing: 0.08em; } }
+    @media (max-width: 1000px) { .site-header #headerGithubLink { display: none; } }
+    @media (max-width: 760px) {
+      .site-header [data-go="contact"], .site-header [data-go="about"], .site-header [data-go="skills"], .wm-long { display: none; }
+      .wm-short { display: inline; }
+      .site-header .header-nav { gap: 0.6rem; }
+      .site-header .view-switch { min-height: 30px; padding: 0 0.6rem; position: relative; }
+      .site-header .view-switch::after { content: ''; position: absolute; inset: -8px 0; }
+      .view-switch .long { display: none; }
+    }
+    /* phones: skills as short lines, so every group fits between header and chapter bar */
+    @media (max-width: 640px) {
+      .skills-grid { grid-template-columns: minmax(0, 1fr); gap: 1.35rem; }
+      .skills-grid .skill-heading { margin-bottom: 0.45rem; }
+      .skills-grid .skill-items { flex-flow: row wrap; gap: 0.1rem 0.4rem; line-height: 1.5; }
+      .skills-grid li:not(:last-child)::after { content: ','; }
+    }
+    /* next to the project doors the rail keeps its dots, and names them on hover */
+    @media (min-width: 641px) { .chapter-rail.dots .chapter-node.active:not(:hover):not(:focus-visible) .node-label { opacity: 0; } }
+    /* no 3D graphics on this device: only the 2D page, right under the name */
+    body.no-gl .choice, body.no-gl .view-switch, body.no-gl #scene-hero-words, body.no-gl #scene-hero-sub { display: none; }
+    
+
+    .role-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+    #flat { display: none; }
+    #corridor-canvas { transition: opacity 0.5s ease; }
+    body.is-flat.quiet:not(.in-room) #corridor-canvas { opacity: 0.8; } /* quieter dust behind reading text */
+    body.is-flat #flat { display: block; }
+    .chapter-rail { transition: opacity 0.45s ease, visibility 0.45s; }
+    body.is-flat .chapter-rail { opacity: 0 !important; visibility: hidden; }
+    body.is-flat .scroll-track { height: 0; } /* the page brings its own first screen (.pin) */
+    body.is-flat .site-header { transition: color 0.4s ease, background 0.4s ease; }
+    @media (min-width: 761px) { /* the header moves into the column while the first section arrives */
+      body.is-flat .site-header {
+        --wide: clamp(1.25rem, 3.6vw, 2.75rem);
+        padding-block: calc(clamp(1.1rem, 2.4vw, 1.75rem) * (1 - var(--arrive, 0)) + 0.6rem * var(--arrive, 0));
+        padding-inline: calc(var(--wide) + (max(5vw, (100vw - 1240px) / 2) - var(--wide)) * var(--arrive, 0));
+      }
+    }
+    body.is-flat .site-header.on-page { background: rgba(0, 0, 0, 0.985); } /* fully opaque, Chrome cut the bottom of the canvas behind it on phones */
+    /* where the light is, the menu turns black by itself, edge by edge */
+    body.is-flat .site-header.in-light { mix-blend-mode: difference; color: #fff; }
+
+    #flat {
+      --soft: rgba(233, 242, 248, 0.82);
+      --faint: rgba(214, 232, 245, 0.70);
+      --line: rgba(220, 238, 248, 0.18);
+      --gut: max(20px, 5vw);
+      --void: clamp(56px, 16vh, 170px);
+      position: relative;
+      z-index: 14;
+      font: 400 16px/1.6 var(--font-sans);
+      color: var(--ink-ice);
+    }
+    #flat * { min-width: 0; }
+    /* the first stretch: the screen holds while 3.3 screens of scroll move what is on it */
+    #flat { pointer-events: none; }
+    #flat > * { pointer-events: auto; }
+    #flat .pin { height: 430vh; pointer-events: none; }
+    #flat .hold { position: sticky; top: 0; height: 100vh; height: 100svh; display: grid; overflow: clip; }
+    #flat .hold > section { grid-area: 1 / 1; min-height: 0; position: relative; z-index: 1; }
+    #flat .hold > section { pointer-events: none; } /* the globe behind the words can be grabbed */
+    #flat .hold .wrap > * { pointer-events: none; }
+    #flat .hold .live .open { pointer-events: auto; }
+    #flat { transition: opacity 0.45s ease; }
+    /* a door opens: its colour runs out over the page (the mask is in the script), then the page is gone */
+    #flat > * { transition: opacity 0.45s ease; }
+    body.in-room #flat > :not(#f-projects), body.no-gl.in-room #flat { opacity: 0; }
+    body.inked #flat { visibility: hidden; }
+    body.no-gl .case-view { background: #05080c center / cover no-repeat; }
+
+    /* every section is one contained screen: a centred column, space at both sides, a thin line between */
+    #flat section { display: grid; align-content: center; min-height: 100vh; min-height: 100svh; padding: 112px var(--gut) 72px; }
+    #flat > section { min-height: 0; } /* as tall as what is in them, so the space between chapters is the same everywhere */
+    #flat > section, #flat .last { margin-top: var(--void); } /* room to breathe between the chapters */
+    #flat .wrap { width: 100%; max-width: 1240px; margin-inline: auto; }
+    #flat h2, #flat .lead, #flat .say, #flat b { font-family: var(--font-display); font-weight: 300; text-wrap: balance; }
+    #flat h2 { font-size: clamp(2.7rem, 4.4vw, 3.9rem); line-height: 1.02; }
+    #flat button { font: inherit; color: inherit; text-align: left; cursor: pointer; }
+    #flat .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border: 1px solid rgba(233, 242, 248, 0.5); background: rgba(0, 0, 0, 0.72); color: var(--ink-ice); font: 400 15px/1 var(--font-sans); text-decoration: none; cursor: pointer; transition: background 0.25s; }
+    #flat .btn:hover { background: rgba(60, 68, 76, 0.8); }
+    #flat .btn.solid { background: #f4f9fc; border-color: #f4f9fc; color: #0a0f14; font-weight: 500; }
+    #flat .btn.solid:hover { background: #fff; }
+    #flat .acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+
+    /* the first screen: words left, the landscape right */
+    #flat .lead { font-size: clamp(3.1rem, 6.2vw, 5.4rem); line-height: 1; letter-spacing: -0.015em; max-width: 6.2em; }
+    body.no-gl #flat #f-start::before { content: ''; position: absolute; inset: 0; z-index: -1; opacity: var(--stay, 1); background: linear-gradient(90deg, rgba(0, 0, 0, 0.75), transparent 70%), url(./img/mesh.webp) center / cover; }
+
+    /* the number and the line around a title */
+    #flat .no { margin-bottom: 14px; font: 400 15px/1 var(--font-mono); letter-spacing: 0.1em; color: #8fc9ef; }
+    #flat .no::after { content: ''; display: inline-block; width: 44px; height: 1px; margin-left: 14px; vertical-align: middle; background: rgba(143, 201, 239, 0.6); }
+    #flat .under { margin-top: 18px; font-size: 18px; color: var(--soft); }
+
+    /* About: a role, a title, who I am, what to do next, and the facts. The globe is beside it */
+    #flat .open { width: min(100%, 600px); }
+    #flat .role { display: inline-flex; align-items: center; gap: 10px; min-height: 34px; padding: 0 16px; margin-bottom: 20px; border: 1px solid rgba(143, 201, 239, 0.45); border-radius: 999px; background: rgba(8, 14, 20, 0.7); color: #a9d6f5; font: 500 13px/1 var(--font-mono); letter-spacing: 0.14em; text-transform: uppercase; }
+    #flat .role::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #8fc9ef; box-shadow: 0 0 12px 2px rgba(143, 201, 239, 0.8); }
+    #flat #f-about h2 { font-size: clamp(3.2rem, 5.4vw, 4.9rem); line-height: 1; }
+    #flat .say { margin-top: 0.75em; font-size: clamp(1.5rem, 2vw, 1.8rem); line-height: 1.26; color: #fff; }
+    #flat .tell { margin-top: 18px; font-size: 16px; line-height: 1.65; color: var(--soft); max-width: 33em; }
+    #flat .open .acts { justify-content: flex-start; gap: 10px; margin-top: 28px; }
+    #flat .open .btn { gap: 9px; min-height: 46px; padding: 0 20px; border-radius: 999px; font-size: 15px; font-weight: 500; }
+    #flat .open .btn svg { flex: none; }
+    #flat .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+    #flat .pills li { display: inline-flex; align-items: center; gap: 9px; padding: 7px 15px 7px 12px; border: 1px solid var(--line); border-radius: 19px; background: rgba(6, 10, 15, 0.72); font-size: 14px; line-height: 1.45; color: var(--soft); }
+    #flat .pills svg { flex: none; color: #8fc9ef; }
+
+    /* the globe in the hand */
+    #flat .grab { position: absolute; border-radius: 50%; pointer-events: none; touch-action: pan-y; -webkit-user-select: none; user-select: none; }
+    #flat .grab.on { pointer-events: auto; cursor: grab; }
+    #flat .grab.on:active { cursor: grabbing; }
+    body.no-gl .grab, body.no-gl .hint { display: none; }
+    #flat .hint { position: absolute; display: flex; align-items: center; gap: 10px; transform: translateX(-50%); padding: 7px 14px; border-radius: 999px; background: rgba(0, 0, 0, 0.6); font-size: 14px; line-height: 1.4; white-space: nowrap; color: var(--ink-ice); opacity: 0; pointer-events: none; transition: opacity 0.4s; }
+
+    #flat .door { position: relative; display: block; width: 100%; padding: 0; border: 3px solid #dfe8ee; background: #0a0d10; overflow: hidden; box-shadow: 0 0 0 3px rgba(223, 232, 238, 0.18); transition: box-shadow 0.5s; }
+    #flat .door.shut { clip-path: inset(-90px 50%); }
+    #flat .door img { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.88); transition: transform 1.1s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s; }
+    #flat .more { display: inline-flex; align-items: center; min-height: 42px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.55); background: rgba(4, 6, 9, 0.8); color: #fff; font: 500 15px/1 var(--font-sans); white-space: nowrap; transition: background 0.3s, color 0.3s; }
+    #flat .door:hover, #flat .door:focus-visible { box-shadow: 0 0 0 3px rgba(223, 232, 238, 0.34), 0 0 60px rgba(190, 220, 240, 0.3); }
+    #flat .door:hover img, #flat .door:focus-visible img { transform: scale(1.06); filter: none; }
+    #flat .door:hover .more, #flat .door:focus-visible .more { background: #fff; color: #0a0f14; }
+
+    /* Experience: a line with one point per job, and each job in one wide block */
+    #flat .line { list-style: none; margin-top: clamp(32px, 5vh, 56px); --rail: clamp(48px, 5vw, 72px); --gap: clamp(20px, 3vh, 32px); }
+    #flat .line > li { position: relative; padding-left: var(--rail); }
+    #flat .line > li + li { margin-top: var(--gap); }
+    #flat .line > li::before { content: ''; position: absolute; z-index: 1; left: 0; top: 34px; width: 17px; height: 17px; border-radius: 50%; border: 2px solid var(--c); background: #000; box-shadow: 0 0 0 7px #000; transition: background 0.5s, box-shadow 0.5s; }
+    #flat .line > li:first-child::before, #flat .line > li.reached::before { background: var(--c); box-shadow: 0 0 0 7px #000, 0 0 30px 8px color-mix(in srgb, var(--c) 45%, transparent); }
+    #flat .line > li:not(:last-child)::after { content: ''; position: absolute; left: 8px; top: 42px; height: calc(100% + var(--gap)); width: 1px; background: linear-gradient(#8fc0e6, #e2a951) 0 0 / 100% calc(var(--drawn, 1) * 100%) no-repeat, rgba(220, 238, 248, 0.2); }
+    #flat article header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: 10px 24px; }
+    #flat .line article { padding: clamp(20px, 2.4vw, 32px) clamp(20px, 2.8vw, 38px); border: 1px solid var(--line); border-radius: 14px; background: rgba(8, 12, 17, 0.78); transition: border-color 0.4s; }
+    #flat .line article:hover { border-color: color-mix(in srgb, var(--c) 60%, transparent); }
+    #flat .line h3 { font: 300 clamp(1.7rem, 2.5vw, 2.15rem)/1.1 var(--font-display); }
+    #flat .line header p { margin-top: 6px; font-size: 17px; color: var(--c); }
+    #flat .line time { padding: 6px 15px; border: 1px solid rgba(220, 238, 248, 0.28); border-radius: 999px; font-size: 14px; color: var(--soft); white-space: nowrap; }
+    #flat .line .sum { margin-top: 14px; font-size: 17px; color: var(--soft); max-width: 84ch; }
+    #flat .line h4 { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); font: 500 15px/1.4 var(--font-sans); color: var(--faint); }
+    #flat .line article ul { display: grid; grid-template-columns: 1fr 1fr; gap: 8px clamp(24px, 4vw, 64px); margin-top: 12px; }
+    #flat .line article li { position: relative; padding-left: 20px; line-height: 1.5; }
+    #flat .line article li::before { content: ''; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 50%; background: var(--c); }
+    #flat .line .tools { margin-top: 16px; font: 400 14px/1.5 var(--font-mono); color: var(--faint); }
+
+    /* one big door, three beside it */
+    #flat .doors { display: grid; grid-template-columns: 2.5fr 1fr 1fr 1fr; gap: clamp(14px, 1.5vw, 20px); margin-top: clamp(28px, 4.5vh, 48px); }
+    #flat .doors .door { height: clamp(430px, 60vh, 600px); }
+    #flat .in { position: absolute; inset: auto 0 0; display: grid; justify-items: start; gap: 10px; padding: 90px clamp(14px, 1.4vw, 24px) clamp(16px, 1.6vw, 26px); background: linear-gradient(transparent, rgba(0, 0, 0, 0.72)); }
+    #flat .in b { font-size: clamp(1.6rem, 2vw, 1.85rem); line-height: 1.04; color: #fff; }
+    #flat .in > span:not(.more) { font-size: 15px; line-height: 1.5; color: rgba(255, 255, 255, 0.9); max-width: 32em; }
+    #flat .in .more { margin-top: 8px; }
+    #flat .doors article:first-child .in { padding-inline: clamp(20px, 2.6vw, 48px); padding-bottom: clamp(22px, 2.6vw, 46px); }
+    #flat .doors article:first-child b { font-size: clamp(3rem, 6vw, 5.2rem); line-height: 0.92; }
+    #flat .doors article:first-child .in > span:not(.more) { font-size: 17px; }
+    #flat .pale .in { background: linear-gradient(transparent, rgba(255, 255, 255, 0.55)); }
+    #flat .pale .in b, #flat .pale .in > span:not(.more) { color: #141b23; }
+
+    /* Skills: cards of small tags. Filled = at work and in projects, plain = at work, dashed = in projects */
+    #flat ul { list-style: none; }
+    #flat #f-skills { padding-block: 100px 44px; }
+    #flat .kinds { display: flex; flex-wrap: wrap; gap: 0 26px; margin-top: 12px; }
+    #flat .kinds button { display: inline-flex; align-items: center; gap: 11px; min-height: 40px; padding: 0; border: 0; background: none; font-size: 15px; font-weight: 500; color: var(--soft); transition: color 0.25s; }
+    #flat .kinds button:hover, #flat .kinds [aria-pressed="true"] { color: #fff; }
+    #flat .kinds [aria-pressed="true"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+    #flat .kinds i { display: grid; place-items: center; width: 34px; height: 24px; }
+    #flat .kinds svg { width: 13px; height: 13px; }
+    #flat .cards { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+    #flat .card { --x: 50%; --y: -200px; position: relative; grid-column: span 4; padding: 19px 22px 22px; border: 1px solid var(--line); border-radius: 14px; background: radial-gradient(420px circle at var(--x) var(--y), rgba(143, 201, 239, 0.07), transparent 70%), rgba(7, 11, 16, 0.86); }
+    #flat .card.shut { opacity: 0; }
+    #flat .card:nth-child(1) { grid-column: span 7; }
+    #flat .card:nth-child(2), #flat .card:nth-child(3) { grid-column: span 5; }
+    #flat .card:nth-child(5) { grid-column: span 3; }
+    #flat .card:nth-child(6) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 32px; }
+    #flat .card:nth-child(6) .tags { grid-column: 2; grid-row: 1 / 3; margin: 0; }
+    /* the edge under the cursor lights up */
+    #flat .card::after { content: ''; position: absolute; inset: -1px; padding: 1px; border-radius: inherit; pointer-events: none; opacity: 0; background: radial-gradient(260px circle at var(--x) var(--y), rgba(190, 226, 250, 0.95), transparent 72%); -webkit-mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); transition: opacity 0.4s; }
+    @media (hover: hover) { #flat .cards:hover .card::after { opacity: 1; } }
+    #flat .card header { flex-wrap: nowrap; justify-content: flex-start; align-items: center; gap: 13px; }
+    #flat .card h3 { font: 300 clamp(1.45rem, 1.8vw, 1.65rem)/1.1 var(--font-display); }
+    #flat .card > p { margin-top: 8px; font-size: 15px; line-height: 1.5; color: var(--faint); }
+    #flat .sign { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: rgba(143, 201, 239, 0.1); color: #a9d6f5; }
+    #flat .sign svg { width: 19px; height: 19px; }
+    #flat .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    #flat .tags li, #flat .kinds i { border: 1px solid rgba(220, 238, 248, 0.24); border-radius: 8px; color: var(--ink-ice); }
+    #flat .tags li { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 0 12px 0 10px; font-size: 14px; font-weight: 500; line-height: 1.2; }
+    #flat .tags svg { flex: none; width: 15px; height: 15px; color: #8fc9ef; }
+    #flat .cards li { transition: opacity 0.3s, border-color 0.3s, background 0.3s; }
+    #flat .tags .b, #flat .kinds .b i { border-color: rgba(143, 201, 239, 0.75); background: rgba(143, 201, 239, 0.16); }
+    #flat .tags .p, #flat .kinds .p i { border-style: dashed; border-color: rgba(143, 201, 239, 0.42); }
+    #flat .big { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    #flat .big li { flex: 1 1 230px; display: flex; align-items: center; gap: 14px; padding: 13px 16px; border: 1px solid rgba(143, 201, 239, 0.75); border-radius: 12px; background: linear-gradient(120deg, rgba(143, 201, 239, 0.24), rgba(143, 201, 239, 0.08)); box-shadow: 0 0 34px rgba(143, 201, 239, 0.12); }
+    #flat .big .sign { width: 44px; height: 44px; background: #bfe0f6; color: #0a1017; }
+    #flat .big .sign svg { width: 24px; height: 24px; }
+    #flat .big b { display: block; font: 500 18px/1.2 var(--font-sans); color: #fff; }
+    #flat .big small { display: flex; align-items: center; gap: 6px; margin-top: 4px; font-size: 13px; line-height: 1.3; color: #b9dcf4; }
+    #flat .big small svg { flex: none; width: 12px; height: 12px; }
+    #flat [data-only="b"] li:not(.b), #flat [data-only="w"] li.p, #flat [data-only="p"] li.w { opacity: 0.22; }
+
+    /* the end: the skills hold, a line of light opens like a door until everything is white */
+    #flat .last::after { content: ''; display: block; height: 135vh; } /* not padding: nothing sticks inside a padding */
+    #flat .last #f-skills { position: sticky; }
+    #flat .glow { position: fixed; top: 0; bottom: 0; visibility: hidden; pointer-events: none; background: linear-gradient(90deg, transparent, rgba(214, 232, 245, 0.5) 22vmin, rgba(214, 232, 245, 0.5) calc(100% - 22vmin), transparent); -webkit-mask: linear-gradient(transparent, #000 30%, #000 70%, transparent); mask: linear-gradient(transparent, #000 30%, #000 70%, transparent); }
+    #flat footer { position: fixed; inset: 0; clip-path: inset(50%); padding: 0 var(--gut); display: grid; grid-template-rows: 1fr auto 1fr; justify-items: center; background: #fff; color: #111820; text-align: center; }
+    #flat footer h2 { grid-row: 2; font-size: clamp(3rem, 7.6vw, 6.6rem); }
+    #flat footer .ways { grid-row: 3; align-self: start; margin-top: clamp(36px, 7vh, 72px); }
+    #flat footer .btn { background: none; color: #111820; border-color: #111820; }
+    #flat footer .btn:hover { background: #eef2f5; }
+    #flat footer .btn.solid { background: #111820; color: #fff; }
+    #flat footer .btn.solid:hover { background: #2c3a48; }
+    #flat .links { display: flex; justify-content: center; gap: 4px 24px; margin-top: 20px; }
+    #flat .links a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; font-size: 15px; text-underline-offset: 6px; text-decoration-thickness: 1px; text-decoration-color: #4f5b67; }
+    #flat .links a:hover { text-decoration-color: currentColor; }
+    #flat footer :focus-visible { outline-color: var(--accent-slate); }
+
+    @media (min-width: 901px) and (max-height: 820px) { /* a laptop window: About fits without moving */
+      #flat #f-about { padding-block: 82px 22px; }
+      #flat .role { min-height: 30px; margin-bottom: 14px; }
+      #flat #f-about h2 { font-size: 3.4rem; }
+      #flat .say { margin-top: 0.55em; font-size: 1.55rem; }
+      #flat .tell { margin-top: 12px; line-height: 1.55; }
+      #flat .open .acts { margin-top: 20px; }
+      #flat .open .btn { min-height: 44px; }
+      #flat .pills { margin-top: 18px; gap: 7px; }
+      #flat .pills li { padding-block: 5px; }
+    }
+    @media (max-width: 900px) {
+      #flat section { min-height: 0; padding-block: 104px 84px; }
+      #flat #f-about { align-content: start; }
+      #flat { --void: clamp(40px, 9vh, 90px); }
+      #flat .doors { grid-template-columns: minmax(0, 1fr); }
+      #flat .doors .door { height: 250px; }
+      #flat .doors article:first-child .door { height: min(66vh, 520px); }
+      #flat .card, #flat .card:nth-child(-n+5) { grid-column: span 6; }
+      #flat .card:nth-child(1) { grid-column: 1 / -1; }
+      #flat .card:nth-child(6) { display: block; }
+      #flat .card:nth-child(6) .tags { margin-top: 16px; }
+    }
+    @media (max-width: 350px) { #flat .doors .door { height: 280px; } }
+    @media (max-width: 619px) {
+      #flat #f-start { align-content: start; padding-top: 15vh; }
+      #flat #f-about { padding-top: 84px; }
+      #flat .role { min-height: 28px; margin-bottom: 12px; padding: 0 13px; font-size: 12px; }
+      #flat #f-about h2 { font-size: 2.7rem; }
+      #flat .say { font-size: 1.32rem; margin-top: 0.5em; }
+      #flat .tell { margin-top: 10px; font-size: 15px; line-height: 1.5; }
+      #flat .no { margin-bottom: 10px; }
+      #flat .open .acts { gap: 8px; margin-top: 16px; }
+      #flat .open .btn { min-height: 44px; padding: 0 15px; font-size: 14px; }
+      #flat .pills { gap: 6px; margin-top: 14px; }
+      #flat .pills li { padding: 5px 12px 5px 10px; font-size: 13px; }
+      #flat .line { --rail: 32px; }
+      #flat .line article ul { grid-template-columns: minmax(0, 1fr); }
+      #flat .cards { gap: 12px; }
+      #flat .card, #flat .card:nth-child(n) { grid-column: 1 / -1; padding: 18px 18px 20px; }
+      #flat #f-skills { padding-block: 84px 60px; }
+      #flat .kinds { flex-direction: column; align-items: flex-start; gap: 0; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1656,11 +1996,16 @@
 
   <!-- Fixed Minimal Top Bar -->
   <header class="site-header" id="siteHeader">
-    <button class="header-wordmark" type="button" data-jump="0">G. SHALHOUP</button>
+    <button class="header-wordmark" type="button" data-jump="0" aria-label="G. Shalhoup, back to the start"><span class="wm-long">G. SHALHOUP</span><span class="wm-short">GS</span></button>
     <nav class="header-nav" aria-label="Primary Navigation">
-      <button type="button" data-jump="0.842">Projects</button>
+      <button type="button" class="view-switch" id="viewSwitch" aria-label="Switch to the 2D page">2D<span class="long">&nbsp;page</span></button>
+      <button class="flat-only" type="button" data-go="about">About</button>
+      <button type="button" data-go="work">Experience</button>
+      <button type="button" data-go="projects">Projects</button>
+      <button class="flat-only" type="button" data-go="skills">Skills</button>
+      <button type="button" data-go="contact">Contact</button>
       <a id="headerCvLink" href="./cv/Ghefar-Shalhoup-CV.pdf" download>CV</a>
-      <a id="headerGithubLink" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="story-only" id="headerGithubLink" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
       <button type="button" id="openIndexBtn">Index</button>
     </nav>
   </header>
@@ -1669,7 +2014,7 @@
   <nav class="chapter-rail" id="chapterRail" aria-label="Story Chapters">
     <div class="rail-track"></div>
     <div class="rail-fill" id="railFill"></div>
-    <button class="chapter-node active" type="button" data-jump="0.0" aria-label="Hero"><span class="node-label">Hero</span></button>
+    <button class="chapter-node active" type="button" data-jump="0.0" aria-label="Start"><span class="node-label">Start</span></button>
     <button class="chapter-node" type="button" data-jump="0.352" aria-label="Damascus"><span class="node-label">Damascus</span></button>
     <button class="chapter-node" type="button" data-jump="0.556" aria-label="Germany"><span class="node-label">Germany</span></button>
     <button class="chapter-node" type="button" data-jump="0.764" aria-label="Skills"><span class="node-label">Skills</span></button>
@@ -1684,6 +2029,11 @@
       <div class="hero-lockup">
         <h1 class="hero-name" id="heroName" aria-label="Ghefar Shalhoup"><span data-roll aria-hidden="true">Ghefar Shalhoup</span></h1>
         <p class="hero-role" id="heroRole" aria-label="AI Engineer"><span data-roll aria-hidden="true">AI Engineer</span></p>
+      </div>
+      <!-- Hovering opens a half. "3 min" is an estimate of the story without its demo videos. -->
+      <div class="choice" role="group" aria-label="How do you want to look around?">
+        <button type="button" data-mode="3d" aria-pressed="true">3D story<span class="more"><span>Immersive · 3 min</span></span></button>
+        <button type="button" data-mode="2d" aria-pressed="false">2D page<span class="more"><span>Quick · all in one place</span></span></button>
       </div>
       <div class="scroll-cue">
         <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 2v10M3.5 8.5L7 12l3.5-3.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -1764,19 +2114,19 @@
           <div>
             <h3 class="skill-heading">AI Engineering</h3>
             <ul class="skill-items">
-              <li>LangGraph</li><li>LangChain</li><li>RAG</li><li>Prompt Engineering</li><li>MCP</li>
+              <li>LangGraph</li><li>LangChain</li><li>RAG</li><li>tool calling</li><li>Prompt Engineering</li><li>MCP</li>
             </ul>
           </div>
           <div>
             <h3 class="skill-heading">Retrieval &amp; Documents</h3>
             <ul class="skill-items">
-              <li>hybrid search</li><li>reranking</li><li>retrieval evaluation</li>
+              <li>Qdrant</li><li>BM25</li><li>hybrid search</li><li>reranking</li><li>Docling</li><li>retrieval evaluation</li>
             </ul>
           </div>
           <div>
             <h3 class="skill-heading">Backend &amp; Data</h3>
             <ul class="skill-items">
-              <li>Python</li><li>FastAPI</li><li>NestJS</li><li>REST APIs</li><li>MongoDB</li><li>SQL</li>
+              <li>Python</li><li>FastAPI</li><li>NestJS</li><li>Django</li><li>REST APIs</li><li>MongoDB</li><li>PostgreSQL</li><li>SQL</li>
             </ul>
           </div>
           <div>
@@ -1788,7 +2138,7 @@
           <div>
             <h3 class="skill-heading">Frontend &amp; Development</h3>
             <ul class="skill-items">
-              <li>React</li><li>TypeScript</li><li>GitHub</li><li>pytest</li><li>LangSmith</li>
+              <li>React</li><li>TypeScript</li><li>WebRTC</li><li>Git</li><li>GitHub Actions</li><li>pytest</li><li>LangSmith</li>
             </ul>
           </div>
         </div>
@@ -1856,12 +2206,15 @@
 
   <div class="scroll-track" aria-hidden="true"></div>
 
+  <!-- The 2D page: filled by "3D OR 2D" in the script, shown only when 2D is chosen -->
+  <div id="flat"></div>
+
   <!-- ================================================================
        COSMIC PORTAL WORLD EDITORIAL CASE-STUDY SPACE
        ================================================================ -->
   <div class="case-view theme-teal" id="caseView" role="dialog" aria-modal="true" aria-label="Project">
     <div class="case-topbar">
-      <button class="case-back" type="button" id="caseBackBtn">← Return to Corridor</button>
+      <button class="case-back" type="button" id="caseBackBtn">← Back to projects</button>
       <div class="case-switcher" id="caseSwitcher">
         <button class="switch-pill" type="button" data-switch-portal="tatweer">Tatweer</button>
         <button class="switch-pill" type="button" data-switch-portal="immorise">IMMORISE</button>
@@ -1887,16 +2240,18 @@
   <div class="drawer-backdrop" id="drawerBackdrop"></div>
   <aside class="index-drawer" id="indexDrawer" role="dialog" aria-modal="true" aria-label="Quick Index" inert>
     <div class="drawer-head">
-      <span style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;">Quick Index</span>
+      <span style="font-family:var(--font-mono);font-size: 12px;letter-spacing:0.18em;text-transform:uppercase;">Quick Index</span>
       <button class="drawer-close" type="button" id="closeIndexBtn">Close <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true"><path d="M2.5 2.5l8 8M10.5 2.5l-8 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
     </div>
 
     <div>
       <p class="drawer-section-title">Jump to Chapter</p>
       <div class="drawer-links-list">
-        <button class="drawer-jump" type="button" data-jump="0.0">Hero</button>
-        <button class="drawer-jump" type="button" data-jump="0.352">Damascus</button>
-        <button class="drawer-jump" type="button" data-jump="0.556">Germany</button>
+        <button class="drawer-jump" type="button" data-jump="0.0">Start</button>
+        <button class="drawer-jump flat-only" type="button" data-go="about">About</button>
+        <button class="drawer-jump flat-only" type="button" data-go="work">Experience</button>
+        <button class="drawer-jump story-only" type="button" data-jump="0.352">Damascus</button>
+        <button class="drawer-jump story-only" type="button" data-jump="0.556">Germany</button>
         <button class="drawer-jump" type="button" data-jump="0.764">Skills</button>
         <button class="drawer-jump" type="button" data-jump="0.842">Projects</button>
         <button class="drawer-jump" type="button" data-jump="0.985">Contact</button>
@@ -1975,6 +2330,20 @@
         berlin: {
           title: 'Germany',
           period: '2025–Present'
+        }
+      },
+
+      overview: {
+        lead: 'Intelligent software for the real world.', // 2D page only; the story keeps its own line
+        about: 'I studied IT Engineering in Damascus. Now I’m doing my Master’s in AI at BTU in Cottbus.',
+        work: 'Two roles so far: AI agents in Berlin, business web apps in Damascus.',
+        story: 'I wanted to go deeper into AI and software engineering, so I moved to Germany. At IMMORISE in Berlin I took an AI assistant from early prototypes to production. Before that, I built business web applications in Damascus.',
+        firstProject: 'studyrag', // leads the 2D page
+        certificates: ['Machine Learning Specialization, DeepLearning.AI & Stanford Online', 'Agentic AI, DeepLearning.AI'],
+        languages: 'Arabic (native), English (C1), German (B1+)',
+        degrees: {
+          berlin: 'M.Sc. Artificial Intelligence, BTU Cottbus-Senftenberg',
+          damascus: 'B.Sc. IT Engineering, AI specialization, Damascus University'
         }
       },
 
@@ -2077,7 +2446,7 @@
           githubRepoSlug: 'war-environment-tracker',
           liveUrl: 'https://ghefarshalhoup.github.io/war-environment-tracker/',
           videoUrl: './media/atlas.mp4',
-          videoNote: 'Kharkiv’s NO₂ was 29% lower after the invasion, yet the full record shows no significant trend.',
+          videoNote: 'Kharkiv’s NO₂ was 29% lower after the invasion, yet the full record shows no significant trend. The app’s own title is “The Last Trend Bender”.',
           posterUrl: '',
           stillAlt: 'The atlas comparing NO₂ in Kharkiv, Kyiv and Prague: Kharkiv fell 29.4% in 2022, with the verdict “No significant trend”',
           line: 'Reads the traces of war in NASA satellite data, and tells a sudden shock from a real trend.',
@@ -2269,7 +2638,7 @@
 
       window.addEventListener('scroll', () => {
         if (!document.getElementById('caseView').classList.contains('open')) {
-          targetScroll = getScrollFrac();
+          targetScroll = flat.on ? 0 : getScrollFrac();
         }
       }, { passive: true });
 
@@ -2388,6 +2757,10 @@
         if (document.getElementById('caseView').classList.contains('open')) {
           exitCaseView();
         }
+        if (flat.on) {
+          flat.go(frac < 0.3 ? 'top' : frac < 0.7 ? 'f-about' : frac < 0.8 ? 'f-skills' : frac < 0.95 ? 'f-projects' : 'f-contact');
+          return;
+        }
         const max = document.documentElement.scrollHeight - window.innerHeight;
         window.scrollTo({ top: storyToScroll(frac) * max, behavior: reducedMotion ? 'auto' : 'smooth' });
       }
@@ -2444,7 +2817,7 @@
       // Accessible Dialog Focus Management
       let lastFocusBeforeOverlay = null;
       function setBackgroundInert(isInert) {
-        [siteHeader, chapterRail, stageEl].forEach((el) => {
+        [siteHeader, chapterRail, stageEl, document.getElementById('flat')].forEach((el) => {
           if (el) el.inert = isInert;
         });
       }
@@ -2503,16 +2876,21 @@
         const proj = PORTFOLIO_DATA.projects[key];
         if (!proj) return;
         activeWorldKey = key;
+        caseView.setAttribute('aria-label', proj.title);
+        document.getElementById('caseBackBtn').textContent = flat.on ? '← Back to the page' : '← Back to projects';
+        caseView.style.backgroundImage = threeActive ? '' : `url("${flat.picture(key)}")`;
         applyWorldThemeClass(key);
         const matchIdx = PROJECT_CARDS.findIndex((c) => c.key === key);
         if (matchIdx !== -1) setActiveProject(matchIdx, false);
 
+        const nextBtn = document.getElementById('worldNextProjectBtn');
         const ghUrl = repoUrl(proj.githubRepoSlug);
         caseTopGithub.href = ghUrl;
         const isWork = proj.wing === 'work';
         caseTopGithub.style.visibility = isWork ? 'hidden' : '';
         const nextCard = PROJECT_CARDS[(matchIdx + 1) % PROJECT_CARDS.length];
-        document.getElementById('worldNextProjectBtn').textContent = `Next: ${nextCard.title}`;
+        nextBtn.dataset.next = flat.on ? flat.next(key) : nextCard.key;
+        nextBtn.textContent = `Next: ${PORTFOLIO_DATA.projects[nextBtn.dataset.next].title}`;
 
         document.querySelectorAll('.switch-pill').forEach((p) => {
           const pillKey = p.getAttribute('data-switch-portal');
@@ -2568,6 +2946,7 @@
       let portalHistoryPushed = false;
       function enterPortal(key) {
         closeIndexDrawer();
+        if (flat.on && PORTFOLIO_DATA.projects[key].wing === 'work') return flat.go(`f-${key}`); // no room there: it is all on the page
         lastFocusBeforeOverlay = document.activeElement;
         worldExiting = false;
         const matchIdx = PROJECT_CARDS.findIndex((c) => c.key === key);
@@ -2576,6 +2955,7 @@
         populateCaseView(key);
         document.body.style.overflow = 'hidden';
         setBackgroundInert(true);
+        if (flat.on) flat.open();
 
         try {
           history.pushState({ portal: key }, '', '#project-' + key);
@@ -2596,16 +2976,18 @@
           return;
         }
 
-        divingPortalKey = key;
-        diveProgress = 0;
-        diveDirection = 1;
+        if (!flat.on) { // in 2D nothing flies: the colour comes to you
+          divingPortalKey = key;
+          diveProgress = 0;
+          diveDirection = 1;
+        }
         worldTargetMix = 1;
         setCorridorChromeVisible(false);
 
         setTimeout(() => {
           if (worldTargetMix < 0.5) return;
           finishOpen();
-        }, 420);
+        }, flat.on ? 1000 : 420);
       }
 
       function exitCaseView(continueForward = false, fromPopstate = false) {
@@ -2614,6 +2996,7 @@
         const openVideo = caseGrid.querySelector('video');
         if (openVideo) openVideo.pause();
         caseView.classList.remove('open');
+        flat.close();
         worldTargetMix = 0;
         divingPortalKey = null;
         diveProgress = 0;
@@ -2624,13 +3007,19 @@
 
         if (portalHistoryPushed && !fromPopstate) {
           portalHistoryPushed = false;
-          try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (_) {}
+          try { history.replaceState(null, '', flat.on ? '#2d' : window.location.pathname + window.location.search); } catch (_) {}
         } else {
           portalHistoryPushed = false;
         }
 
         const max = document.documentElement.scrollHeight - window.innerHeight;
-        if (continueForward) {
+        if (flat.on) {
+          window.scrollTo({ top: savedScrollBeforeDive, behavior: 'instant' });
+          flat.place();
+          if (continueForward) flat.go('f-contact');
+          else if (lastFocusBeforeOverlay && lastFocusBeforeOverlay.focus) lastFocusBeforeOverlay.focus({ preventScroll: true });
+          setTimeout(() => { worldExiting = false; }, 320);
+        } else if (continueForward) {
           const startExitY = Math.round(storyToScroll(0.878) * max);
           window.scrollTo({ top: startExitY, behavior: 'auto' });
           targetScroll = getScrollFrac();
@@ -2654,9 +3043,7 @@
       document.getElementById('caseBackBtn').addEventListener('click', () => exitCaseView(false));
       document.getElementById('worldContinueBtn').addEventListener('click', () => exitCaseView(true));
       document.getElementById('worldNextProjectBtn').addEventListener('click', () => {
-        const nextIdx = (activeProjectIdx + 1) % PROJECT_CARDS.length;
-        setActiveProject(nextIdx, false);
-        populateCaseView(PROJECT_CARDS[nextIdx].key);
+        populateCaseView(document.getElementById('worldNextProjectBtn').dataset.next);
         caseView.scrollTop = 0;
       });
       document.querySelectorAll('.switch-pill').forEach((pill) => {
@@ -2682,6 +3069,460 @@
           }
         }
       });
+
+      // ================================================================
+      // 3D OR 2D. Same first screen. In 3D the camera flies forward (the story).
+      // In 2D it is one page that goes down. Its first and last stretch hold still while the scroll
+      // moves things: the landscape curls up into a globe, the globe comes closer and its dots drift apart into the void, light opens the last door.
+      // Only the projects have rooms here; everything else is said on the page itself.
+      // Texts come from PORTFOLIO_DATA (overview: lead, about) and the story's own lines.
+      // ================================================================
+      const GLOBE_R = 5.2, GLOBE_LON = 25; // the globe's size in the scene, and the longitude it faces
+      const flat = (() => {
+        const el = document.getElementById('flat');
+        const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+        const say = (id) => esc(document.querySelector(`#${id} .narration-line`).textContent.trim());
+        const D = PORTFOLIO_DATA, O = D.overview, mail = `mailto:${D.email}`;
+        const cards = (wing) => PROJECT_CARDS.filter((c) => c.wing === wing).map((c) => ({ ...c, ...D.projects[c.key] }));
+        const picture = (key) => `./img/door-${key}.webp`;
+        // Every door is a button into its room
+        const room = (key, title, cls, inside) => `<button class="${cls}" type="button" data-room="${key}" aria-label="Learn more: ${esc(title)}">${inside}</button>`;
+        const art = (key) => `<img src="${picture(key)}" width="480" height="930" loading="lazy" alt="">`;
+        const wide = (key) => `./img/wide-${key}.webp`;
+        const out = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${text}</a>`;
+        // Skills: which kind of work each one comes from. b = at work and in own projects, w = at work, p = in own projects
+        const SKILLS = [
+          ['AI Engineering', 'nodes', 'Assistants that use tools and answer from real documents.', [
+            ['LangGraph', 'langgraph', 'b'], ['RAG', 'page', 'b'], ['LangChain', 'langchain', 'w'], ['MCP', 'modelcontextprotocol', 'w'], ['Prompt Engineering', 'prompt', 'b'], ['Tool calling', 'wrench', 'p'], ['OpenAI API', 'spark', 'p']]],
+          ['Retrieval & Documents', 'find', 'Finding the right passage, then testing that it was the right one.', [
+            ['Hybrid search', 'find', 'b'], ['Reranking', 'rank', 'b'], ['Retrieval evaluation', 'check', 'b'], ['Qdrant', 'qdrant', 'w'], ['BM25', 'words', 'w'], ['Docling', 'page', 'w']]],
+          ['Backend & Data', 'stack', 'The APIs and databases behind assistants and business apps.', [
+            ['Python', 'python', 'b'], ['FastAPI', 'fastapi', 'b'], ['SQL', 'base', 'b'], ['Django', 'django', 'w'], ['NestJS', 'nestjs', 'w'], ['REST APIs', 'braces', 'w'], ['C#', 'hash', 'w'], ['MySQL', 'base', 'w'], ['MongoDB', 'mongodb', 'w'], ['PostgreSQL', 'postgresql', 'p']]],
+          ['ML & Analytics', 'bars', 'Predictions from data, with the reasons shown.', [
+            ['scikit-learn', 'scikitlearn', 'p'], ['LightGBM', 'tree', 'p'], ['SHAP', 'bars', 'p'], ['pandas', 'pandas', 'p'], ['NumPy', 'numpy', 'p'], ['DuckDB', 'duckdb', 'p']]],
+          ['Frontend', 'window', 'The part people see and talk to.', [
+            ['JavaScript', 'javascript', 'w'], ['TypeScript', 'typescript', 'p'], ['React', 'react', 'p'], ['WebRTC', 'webrtc', 'p'], ['Streamlit', 'streamlit', 'p']]],
+          ['Tools & Practices', 'wrench', 'How I test, trace and ship.', [
+            ['Git', 'git', 'b'], ['LangSmith', 'pulse', 'w'], ['pytest', 'pytest', 'p'], ['GitHub Actions', 'githubactions', 'p']]]
+        ];
+        const KINDS = { b: 'At work and in my projects', w: 'At work', p: 'In my projects' };
+        // Brand marks: Simple Icons (CC0). The rest are drawn here, in the same 24 units
+        const MARKS = {"django": "M11.146 0h3.924v18.166c-2.013.382-3.491.535-5.096.535-4.791 0-7.288-2.166-7.288-6.32 0-4.002 2.65-6.6 6.753-6.6.637 0 1.121.05 1.707.203zm0 9.143a3.894 3.894 0 00-1.325-.204c-1.988 0-3.134 1.223-3.134 3.365 0 2.09 1.096 3.236 3.109 3.236.433 0 .79-.025 1.35-.102V9.142zM21.314 6.06v9.098c0 3.134-.229 4.638-.917 5.937-.637 1.249-1.478 2.039-3.211 2.905l-3.644-1.733c1.733-.815 2.574-1.53 3.109-2.625.561-1.121.739-2.421.739-5.835V6.059h3.924zM17.39.021h3.924v4.026H17.39z", "duckdb": "M12 0C5.363 0 0 5.363 0 12s5.363 12 12 12 12-5.363 12-12S18.637 0 12 0zM9.502 7.03a4.974 4.974 0 0 1 4.97 4.97 4.974 4.974 0 0 1-4.97 4.97A4.974 4.974 0 0 1 4.532 12a4.974 4.974 0 0 1 4.97-4.97zm6.563 3.183h2.351c.98 0 1.787.782 1.787 1.762s-.807 1.789-1.787 1.789h-2.351v-3.551z", "fastapi": "M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896", "git": "M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z", "githubactions": "M10.984 13.836a.5.5 0 0 1-.353-.146l-.745-.743a.5.5 0 1 1 .706-.708l.392.391 1.181-1.18a.5.5 0 0 1 .708.707l-1.535 1.533a.504.504 0 0 1-.354.146zm9.353-.147l1.534-1.532a.5.5 0 0 0-.707-.707l-1.181 1.18-.392-.391a.5.5 0 1 0-.706.708l.746.743a.497.497 0 0 0 .706-.001zM4.527 7.452l2.557-1.585A1 1 0 0 0 7.09 4.17L4.533 2.56A1 1 0 0 0 3 3.406v3.196a1.001 1.001 0 0 0 1.527.85zm2.03-2.436L4 6.602V3.406l2.557 1.61zM24 12.5c0 1.93-1.57 3.5-3.5 3.5a3.503 3.503 0 0 1-3.46-3h-2.08a3.503 3.503 0 0 1-3.46 3 3.502 3.502 0 0 1-3.46-3h-.558c-.972 0-1.85-.399-2.482-1.042V17c0 1.654 1.346 3 3 3h.04c.244-1.693 1.7-3 3.46-3 1.93 0 3.5 1.57 3.5 3.5S13.43 24 11.5 24a3.502 3.502 0 0 1-3.46-3H8c-2.206 0-4-1.794-4-4V9.899A5.008 5.008 0 0 1 0 5c0-2.757 2.243-5 5-5s5 2.243 5 5a5.005 5.005 0 0 1-4.952 4.998A2.482 2.482 0 0 0 7.482 12h.558c.244-1.693 1.7-3 3.46-3a3.502 3.502 0 0 1 3.46 3h2.08a3.503 3.503 0 0 1 3.46-3c1.93 0 3.5 1.57 3.5 3.5zm-15 8c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5-1.122-2.5-2.5-2.5S9 19.122 9 20.5zM5 9c2.206 0 4-1.794 4-4S7.206 1 5 1 1 2.794 1 5s1.794 4 4 4zm9 3.5c0-1.378-1.122-2.5-2.5-2.5S9 11.122 9 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5zm9 0c0-1.378-1.122-2.5-2.5-2.5S18 11.122 18 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5zm-13 8a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0zm2 0a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0zm12 0c0 1.93-1.57 3.5-3.5 3.5a3.503 3.503 0 0 1-3.46-3.002c-.007.001-.013.005-.021.005l-.506.017h-.017a.5.5 0 0 1-.016-.999l.506-.017c.018-.002.035.006.052.007A3.503 3.503 0 0 1 20.5 17c1.93 0 3.5 1.57 3.5 3.5zm-1 0c0-1.378-1.122-2.5-2.5-2.5S18 19.122 18 20.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5z", "javascript": "M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z", "langchain": "M13.796 0a6.93 6.93 0 0 0-4.91 2.019L5.451 5.455l3.273 3.27 3.432-3.432a2.284 2.284 0 0 1 3.277 0 2.28 2.28 0 0 1 0 3.275L12 12.001l3.273 3.273 3.433-3.435c2.692-2.692 2.692-7.127 0-9.82A6.92 6.92 0 0 0 13.796 0m-5.07 8.728-3.433 3.434c-2.692 2.693-2.692 7.126 0 9.819A6.92 6.92 0 0 0 10.203 24a6.93 6.93 0 0 0 4.911-2.02l3.432-3.432-3.271-3.272-3.433 3.433a2.284 2.284 0 0 1-3.277 0 2.28 2.28 0 0 1 0-3.276L12 12z", "langgraph": "M5 19H10A5 5 0 115 14ZM19 14A5 5 0 1114 19H19ZM10 5A5 5 0 105 10V5ZM19 5V10A5 5 0 1014 5Z", "modelcontextprotocol": "M13.85 0a4.16 4.16 0 0 0-2.95 1.217L1.456 10.66a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l9.442-9.442a2.49 2.49 0 0 1 3.541 0 2.49 2.49 0 0 1 0 3.541L8.59 12.97l-.1.1a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l.1-.098 7.03-7.034a2.49 2.49 0 0 1 3.542 0l.049.05a2.49 2.49 0 0 1 0 3.54l-8.54 8.54a1.96 1.96 0 0 0 0 2.755l1.753 1.753a.835.835 0 0 0 1.18 0 .835.835 0 0 0 0-1.18l-1.753-1.753a.266.266 0 0 1 0-.394l8.54-8.54a4.185 4.185 0 0 0 0-5.9l-.05-.05a4.16 4.16 0 0 0-2.95-1.218c-.2 0-.401.02-.6.048a4.17 4.17 0 0 0-1.17-3.552A4.16 4.16 0 0 0 13.85 0m0 3.333a.84.84 0 0 0-.59.245L6.275 10.56a4.186 4.186 0 0 0 0 5.902 4.186 4.186 0 0 0 5.902 0L19.16 9.48a.835.835 0 0 0 0-1.18.835.835 0 0 0-1.18 0l-6.985 6.984a2.49 2.49 0 0 1-3.54 0 2.49 2.49 0 0 1 0-3.54l6.983-6.985a.835.835 0 0 0 0-1.18.84.84 0 0 0-.59-.245", "mongodb": "M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0111.91 24h.481c.114-1.032.284-2.056.51-3.07.417-.296.604-.463.85-.693a11.342 11.342 0 003.639-8.464c.01-.814-.103-1.662-.197-2.218zm-5.336 8.195s0-8.291.275-8.29c.213 0 .49 10.695.49 10.695-.381-.045-.765-1.76-.765-2.405z", "nestjs": "M14.131.047c-.173 0-.334.037-.483.087.316.21.49.49.576.806.007.043.019.074.025.117a.681.681 0 0 1 .013.112c.024.545-.143.614-.26.936-.18.415-.13.861.086 1.22a.74.74 0 0 0 .074.137c-.235-1.568 1.073-1.803 1.314-2.293.019-.428-.334-.713-.613-.911a1.37 1.37 0 0 0-.732-.21zM16.102.4c-.024.143-.006.106-.012.18-.006.05-.006.112-.012.161-.013.05-.025.1-.044.149-.012.05-.03.1-.05.149l-.067.142c-.02.025-.031.05-.05.075l-.037.055a2.152 2.152 0 0 1-.093.124c-.037.038-.068.081-.112.112v.006c-.037.031-.074.068-.118.1-.13.099-.278.173-.415.266-.043.03-.087.056-.124.093a.906.906 0 0 0-.118.099c-.043.037-.074.074-.111.118-.031.037-.068.08-.093.124a1.582 1.582 0 0 0-.087.13c-.025.05-.043.093-.068.142-.019.05-.037.093-.05.143a2.007 2.007 0 0 0-.043.155c-.006.025-.006.056-.012.08-.007.025-.007.05-.013.075 0 .05-.006.105-.006.155 0 .037 0 .074.006.111 0 .05.006.1.019.155.006.05.018.1.03.15.02.049.032.098.05.148.013.03.031.062.044.087l-1.426-.552c-.241-.068-.477-.13-.719-.186l-.39-.093c-.372-.074-.75-.13-1.128-.167-.013 0-.019-.006-.031-.006A11.082 11.082 0 0 0 8.9 2.855c-.378.025-.756.074-1.134.136a12.45 12.45 0 0 0-.837.174l-.279.074c-.092.037-.18.08-.266.118l-.205.093c-.012.006-.024.006-.03.012-.063.031-.118.056-.174.087a2.738 2.738 0 0 0-.236.118c-.043.018-.086.043-.124.062a.559.559 0 0 1-.055.03c-.056.032-.112.063-.162.094a1.56 1.56 0 0 0-.148.093c-.044.03-.087.055-.124.086-.006.007-.013.007-.019.013-.037.025-.08.056-.118.087l-.012.012-.093.074c-.012.007-.025.019-.037.025-.031.025-.062.056-.093.08-.006.013-.019.02-.025.025-.037.038-.074.069-.111.106-.007 0-.007.006-.013.012a1.742 1.742 0 0 0-.111.106c-.007.006-.007.012-.013.012a1.454 1.454 0 0 0-.093.1c-.012.012-.03.024-.043.036a1.374 1.374 0 0 1-.106.112c-.006.012-.018.019-.024.03-.05.05-.093.1-.143.15l-.018.018c-.1.106-.205.211-.317.304-.111.1-.229.192-.347.273a3.777 3.777 0 0 1-.762.421c-.13.056-.267.106-.403.149-.26.056-.527.161-.756.18-.05 0-.105.012-.155.018l-.155.037-.149.056c-.05.019-.099.044-.148.068-.044.031-.093.056-.137.087a1.011 1.011 0 0 0-.124.106c-.043.03-.087.074-.124.111-.037.043-.074.08-.105.124-.031.05-.068.093-.093.143a1.092 1.092 0 0 0-.087.142c-.025.056-.05.106-.068.161-.019.05-.037.106-.056.161-.012.05-.025.1-.03.15 0 .005-.007.012-.007.018-.012.056-.012.13-.019.167C.006 7.95 0 7.986 0 8.03a.657.657 0 0 0 .074.31v.006c.019.037.044.075.069.112.024.037.05.074.08.111.031.031.068.069.106.1a.906.906 0 0 0 .117.099c.149.13.186.173.378.272.031.019.062.031.1.05.006 0 .012.006.018.006 0 .013 0 .019.006.031a1.272 1.272 0 0 0 .08.298c.02.037.032.074.05.111.007.013.013.025.02.031.024.05.049.093.073.137l.093.13c.031.037.069.08.106.118.037.037.074.068.118.105 0 0 .006.006.012.006.037.031.074.062.112.087a.986.986 0 0 0 .136.08c.043.025.093.05.142.069a.73.73 0 0 0 .124.043c.007.006.013.006.025.012.025.007.056.013.08.019-.018.335-.024.65.026.762.055.124.328-.254.6-.688-.036.428-.061.93 0 1.079.069.155.44-.329.763-.862 4.395-1.016 8.405 2.02 8.826 6.31-.08-.67-.905-1.041-1.283-.948-.186.458-.502 1.047-1.01 1.413.043-.41.025-.83-.062-1.24a4.009 4.009 0 0 1-.769 1.562c-.588.043-1.177-.242-1.487-.67-.025-.018-.031-.055-.05-.08-.018-.043-.037-.087-.05-.13a.515.515 0 0 1-.037-.13c-.006-.044-.006-.087-.006-.137v-.093a.992.992 0 0 1 .031-.13c.013-.043.025-.086.044-.13.024-.043.043-.087.074-.13.105-.298.105-.54-.087-.682a.706.706 0 0 0-.118-.062c-.024-.006-.055-.018-.08-.025l-.05-.018a.847.847 0 0 0-.13-.031.472.472 0 0 0-.13-.019 1.01 1.01 0 0 0-.136-.012c-.031 0-.062.006-.093.006a.484.484 0 0 0-.137.019c-.043.006-.086.012-.13.024a1.068 1.068 0 0 0-.13.044c-.043.018-.08.037-.124.056-.037.018-.074.043-.118.062-1.444.942-.582 3.148.403 3.787-.372.068-.75.148-.855.229l-.013.012c.267.161.546.298.837.416.397.13.818.247 1.004.297v.006a5.996 5.996 0 0 0 1.562.112c2.746-.192 4.996-2.281 5.405-5.033l.037.161c.019.112.043.23.056.347v.006c.012.056.018.112.025.162v.024c.006.056.012.112.012.162.006.068.012.136.012.204v.1c0 .03.007.067.007.098 0 .038-.007.075-.007.112v.087c0 .043-.006.08-.006.124 0 .025 0 .05-.006.08 0 .044-.006.087-.006.137-.006.018-.006.037-.006.055l-.02.143c0 .019 0 .037-.005.056-.007.062-.019.118-.025.18v.012l-.037.174v.018l-.037.167c0 .007-.007.02-.007.025a1.663 1.663 0 0 1-.043.168v.018c-.019.062-.037.118-.05.174-.006.006-.006.012-.006.012l-.056.186c-.024.062-.043.118-.068.18-.025.062-.043.124-.068.18-.025.062-.05.117-.074.18h-.007c-.024.055-.05.117-.08.173a.302.302 0 0 1-.019.043c-.006.006-.006.013-.012.019a5.867 5.867 0 0 1-1.742 2.082c-.05.031-.099.069-.149.106-.012.012-.03.018-.043.03a2.603 2.603 0 0 1-.136.094l.018.037h.007l.26-.037h.006c.161-.025.322-.056.483-.087.044-.006.093-.019.137-.031l.087-.019c.043-.006.086-.018.13-.024.037-.013.074-.02.111-.031.62-.15 1.221-.354 1.798-.595a9.926 9.926 0 0 1-3.85 3.142c.714-.05 1.426-.167 2.114-.366a9.903 9.903 0 0 0 5.857-4.68 9.893 9.893 0 0 1-1.667 3.986 9.758 9.758 0 0 0 1.655-1.376 9.824 9.824 0 0 0 2.61-5.268c.21.98.272 1.99.18 2.987 4.474-6.241.371-12.712-1.346-14.416-.006-.013-.012-.019-.012-.031-.006.006-.006.006-.006.012 0-.006 0-.006-.007-.012 0 .074-.006.148-.012.223a8.34 8.34 0 0 1-.062.415c-.03.136-.068.273-.105.41-.044.13-.093.266-.15.396a5.322 5.322 0 0 1-.185.378 4.735 4.735 0 0 1-.477.688c-.093.111-.192.21-.292.31a3.994 3.994 0 0 1-.18.155l-.142.124a3.459 3.459 0 0 1-.347.241 4.295 4.295 0 0 1-.366.211c-.13.062-.26.118-.39.174a4.364 4.364 0 0 1-.818.223c-.143.025-.285.037-.422.05a4.914 4.914 0 0 1-.297.012 4.66 4.66 0 0 1-.422-.025 3.137 3.137 0 0 1-.421-.062 3.136 3.136 0 0 1-.415-.105h-.007c.137-.013.273-.025.41-.05a4.493 4.493 0 0 0 .818-.223c.136-.05.266-.112.39-.174.13-.062.248-.13.372-.204.118-.08.235-.161.347-.248.112-.087.217-.18.316-.279.105-.093.198-.198.291-.304.093-.111.18-.223.26-.334.013-.019.026-.044.038-.062.062-.1.124-.199.18-.298a4.272 4.272 0 0 0 .334-.775c.044-.13.075-.266.106-.403.025-.142.05-.278.062-.415.012-.142.025-.285.025-.421 0-.1-.007-.199-.013-.298a6.726 6.726 0 0 0-.05-.415 4.493 4.493 0 0 0-.092-.415c-.044-.13-.087-.267-.137-.397-.05-.13-.111-.26-.173-.384-.069-.124-.137-.248-.211-.366a6.843 6.843 0 0 0-.248-.34c-.093-.106-.186-.212-.285-.317a3.878 3.878 0 0 0-.161-.155c-.28-.217-.57-.421-.862-.607a1.154 1.154 0 0 0-.124-.062 2.415 2.415 0 0 0-.589-.26Z", "numpy": "M10.315 4.876L6.3048 2.8517l-4.401 2.1965 4.1186 2.0683zm1.8381.9277l4.2045 2.1223-4.3622 2.1906-4.125-2.0718zm5.6153-2.9213l4.3193 2.1658-3.863 1.9402-4.2131-2.1252zm-1.859-.9329L12.021 0 8.1742 1.9193l4.0068 2.0208zm-3.0401 16.7443V24l4.7107-2.3507-.0053-5.3085zm4.7037-4.2057l-.0052-5.2528-4.6985 2.3356v5.2546zm5.6553-.9845v5.327l-4.0178 2.0052-.0029-5.3028zm0-1.8626V6.4214l-4.0253 2.001.0034 5.2633zM11.2062 11.571L8.0333 9.9756v6.895s-3.8804-8.2564-4.2399-8.998c-.0463-.0957-.2371-.2007-.2858-.2262C2.8118 7.2812.773 6.2485.773 6.2485V18.43l2.8204 1.5076v-6.3674s3.8392 7.3775 3.878 7.458c.0389.0807.4245.8582.8362 1.1314.5485.363 2.8992 1.7766 2.8992 1.7766z", "pandas": "M16.922 0h2.623v18.104h-2.623zm-4.126 12.94h2.623v2.57h-2.623zm0-7.037h2.623v5.446h-2.623zm0 11.197h2.623v5.446h-2.623zM4.456 5.896h2.622V24H4.455zm4.213 2.559h2.623v2.57H8.67zm0 4.151h2.623v5.447H8.67zm0-11.187h2.623v5.446H8.67Z", "postgresql": "M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z", "pytest": "M2.6152 0v.8867h3.8399V0zm5.0215 0v.8867h3.8418V0zm4.957 0v.8867h3.8418V0zm4.9356 0v.8867h3.8418V0zM2.4473 1.8945a.935.935 0 0 0-.9356.9356c0 .517.4185.9375.9356.9375h19.1054c.5171 0 .9356-.4204.9356-.9375a.935.935 0 0 0-.9356-.9356zm.168 2.8477V24H6.455V4.7422zm5.0214 0V20.543h3.8418V4.7422zm4.957 0V15.291h3.8497V4.7422zm4.9356 0v6.4941h3.8418V4.7422z", "python": "M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088", "qdrant": "m12 16.5 3.897-2.25v-4.5L12 7.5 8.103 9.75v4.5zM1.607 18 12 24l3.897-2.25v-4.5L12 19.5l-6.495-3.75v-7.5L12 4.5l6.495 3.75v15L22.393 21V6L12 0 1.607 6Z", "react": "M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z", "scikitlearn": "M15.601 5.53c-1.91.035-3.981.91-5.63 2.56-2.93 2.93-2.083 8.53-1.088 9.525.805.804 6.595 1.843 9.526-1.088a9.74 9.74 0 0 0 .584-.643c.043-.292.205-.66.489-1.106a1.848 1.848 0 0 1-.537.176c-.144.265-.37.55-.676.855-.354.335-.607.554-.76.656a.795.795 0 0 1-.437.152c-.35 0-.514-.308-.494-.924-.22.316-.425.549-.612.7a.914.914 0 0 1-.578.224c-.194 0-.36-.09-.496-.273a1.03 1.03 0 0 1-.193-.507 4.016 4.016 0 0 1-.726.583c-.224.132-.47.197-.74.197-.3 0-.543-.096-.727-.288a.978.978 0 0 1-.257-.524v.004c-.3.276-.564.48-.79.611a1.295 1.295 0 0 1-.649.197.693.693 0 0 1-.571-.275c-.145-.183-.218-.43-.218-.739 0-.464.101-1.02.302-1.67.201-.65.445-1.25.733-1.797l.842-.312a.21.21 0 0 1 .06-.013c.063 0 .116.047.157.14.04.095.061.221.061.38 0 .451-.104.888-.312 1.31-.207.422-.532.873-.974 1.352-.018.23-.027.388-.027.474 0 .193.036.345.106.458.071.113.165.169.282.169a.71.71 0 0 0 .382-.13c.132-.084.333-.26.602-.523.028-.418.187-.798.482-1.142.324-.38.685-.569 1.08-.569.206 0 .37.054.494.16a.524.524 0 0 1 .186.417c0 .458-.486.829-1.459 1.114.088.43.32.646.693.646a.807.807 0 0 0 .417-.117c.129-.076.321-.243.575-.497.032-.252.118-.495.259-.728.182-.3.416-.544.701-.73.285-.185.537-.278.756-.278.276 0 .47.127.58.381l.677-.374h.186l-.292.971c-.15.488-.226.823-.226 1.004 0 .19.067.285.202.285.086 0 .181-.045.285-.137.104-.092.25-.232.437-.42v.001c.143-.155.274-.32.392-.494-.19-.084-.285-.21-.285-.375 0-.17.058-.352.174-.545.116-.194.275-.29.479-.29.172 0 .258.088.258.265 0 .139-.05.338-.149.596.367-.04.687-.32.961-.842l.228-.01c1.059-2.438.828-5.075-.83-6.732-1.019-1.02-2.408-1.5-3.895-1.471zm4.725 8.203a8.938 8.938 0 0 1-1.333 2.151 1.09 1.09 0 0 0-.012.147c0 .168.047.309.14.423.092.113.206.17.34.17.296 0 .714-.264 1.254-.787-.001.04-.003.08-.003.121 0 .146.012.368.036.666l.733-.172c0-.2.003-.357.01-.474.01-.157.033-.33.066-.517.02-.11.07-.216.152-.315l.186-.216a5.276 5.276 0 0 1 .378-.397c.062-.055.116-.099.162-.13a.26.26 0 0 1 .123-.046c.055 0 .083.035.083.106 0 .07-.052.236-.156.497-.194.486-.292.848-.292 1.084 0 .175.046.314.136.418a.45.45 0 0 0 .358.155c.365 0 .803-.269 1.313-.808v-.381c-.361.426-.623.64-.784.64-.109 0-.163-.067-.163-.2 0-.1.065-.316.195-.65.19-.486.285-.836.285-1.048a.464.464 0 0 0-.112-.319.36.36 0 0 0-.282-.127c-.165 0-.354.077-.567.233-.213.156-.5.436-.863.84.053-.262.165-.622.335-1.08l-.809.156a6.54 6.54 0 0 0-.399 1.074c-.04.156-.07.316-.092.48a7.447 7.447 0 0 1-.49.45.38.38 0 0 1-.229.08.208.208 0 0 1-.174-.082.352.352 0 0 1-.064-.222c0-.1.019-.214.056-.343.038-.13.12-.373.249-.731l.308-.849zm-17.21-2.927c-.863-.016-1.67.263-2.261.854-1.352 1.352-1.07 3.827.631 5.527 1.7 1.701 4.95 1.21 5.527.632.467-.466 1.07-3.827-.631-5.527-.957-.957-2.158-1.465-3.267-1.486zm12.285.358h.166v.21H15.4zm.427 0h.166v.865l.46-.455h.195l-.364.362.428.684h-.198l-.357-.575-.164.166v.41h-.166zm1.016 0h.166v.21h-.166zm.481.122h.166v.288h.172v.135h-.172v.717c0 .037.006.062.02.075.012.013.037.02.074.02a.23.23 0 0 0 .078-.01v.141a.802.802 0 0 1-.136.014.23.23 0 0 1-.15-.043.15.15 0 0 1-.052-.123v-.79h-.141v-.136h.141zm-3.562.258c.081 0 .15.012.207.038.057.024.1.061.13.11s.045.106.045.173h-.176c-.006-.111-.075-.167-.208-.167a.285.285 0 0 0-.164.041.134.134 0 0 0-.06.117c0 .035.015.065.045.088.03.024.08.044.15.06l.16.039a.47.47 0 0 1 .224.105c.047.046.07.108.07.186a.3.3 0 0 1-.052.175.327.327 0 0 1-.152.116.585.585 0 0 1-.226.041c-.136 0-.24-.03-.309-.088-.069-.059-.105-.149-.109-.269h.176c.004.037.01.065.017.084a.166.166 0 0 0 .034.054c.044.043.112.065.204.065a.31.31 0 0 0 .177-.045.139.139 0 0 0 .067-.119.116.116 0 0 0-.038-.09.287.287 0 0 0-.124-.055l-.156-.038a1.248 1.248 0 0 1-.159-.05.359.359 0 0 1-.098-.061.22.22 0 0 1-.058-.083.32.32 0 0 1-.016-.108c0-.096.036-.174.109-.232a.45.45 0 0 1 .29-.087zm1.035 0a.46.46 0 0 1 .202.043.351.351 0 0 1 .187.212.577.577 0 0 1 .023.126h-.168a.256.256 0 0 0-.078-.168.242.242 0 0 0-.17-.06.248.248 0 0 0-.155.05.306.306 0 0 0-.1.144.662.662 0 0 0-.034.224.58.58 0 0 0 .035.214.299.299 0 0 0 .101.135.261.261 0 0 0 .157.048c.142 0 .227-.084.256-.252h.167a.519.519 0 0 1-.065.22.35.35 0 0 1-.146.138.464.464 0 0 1-.216.048.448.448 0 0 1-.246-.066.441.441 0 0 1-.161-.192.703.703 0 0 1-.057-.293c0-.085.01-.163.032-.233a.522.522 0 0 1 .095-.182.403.403 0 0 1 .15-.117.453.453 0 0 1 .191-.04zm.603.03h.166v1.046H15.4zm1.443 0h.166v1.046h-.166zm-5.05.618c-.08 0-.2.204-.356.611-.155.407-.308.977-.459 1.71.281-.312.509-.662.683-1.05.175-.387.262-.72.262-.999a.455.455 0 0 0-.036-.197c-.025-.05-.056-.075-.093-.075zm4.662 1.797c-.221 0-.431.188-.629.563-.197.376-.296.722-.296 1.038 0 .12.029.216.088.29a.273.273 0 0 0 .223.111c.221 0 .43-.188.625-.565.196-.377.294-.725.294-1.043a.457.457 0 0 0-.083-.29.269.269 0 0 0-.222-.104zm-2.848.007c-.146 0-.285.11-.417.333-.133.222-.2.51-.2.866.566-.159.849-.452.849-.881 0-.212-.077-.318-.232-.318Z", "streamlit": "M16.673 11.32l6.862-3.618c.233-.136.554.12.442.387L20.463 17.1zm-8.556-.229l3.473-5.187c.203-.328.578-.316.793-.028l7.886 11.75zm-3.375 7.25c-.28 0-.835-.284-.993-.716l-3.72-9.46c-.118-.331.139-.614.48-.464l19.474 10.306c-.149.147-.453.337-.72.334z", "typescript": "M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z", "webrtc": "M11.9998.3598c-2.8272 0-5.1456 2.1733-5.3793 4.94a5.4117 5.4117 0 00-1.2207-.1401C2.418 5.1597 0 7.5779 0 10.5603c0 2.2203 1.341 4.1274 3.2568 4.957a5.3734 5.3734 0 00-.7372 2.7227c0 2.9823 2.4175 5.4002 5.4002 5.4002 1.6627 0 3.1492-.7522 4.1397-1.934.9906 1.1818 2.4773 1.934 4.1398 1.934 2.983 0 5.4004-2.418 5.4004-5.4002 0-.9719-.258-1.883-.7073-2.6708C22.7283 14.7068 24 12.8418 24 10.6795c0-2.9823-2.4175-5.4006-5.3998-5.4006-.417 0-.8223.049-1.2121.1384C17.2112 2.5949 14.867.3598 11.9998.3598zm-5.717 6.8683h10.5924c.7458 0 1.352.605 1.352 1.3487v7.6463c0 .7438-.6062 1.3482-1.352 1.3482h-3.6085l-7.24 3.5491 1.1008-3.5491h-.8447c-.7458 0-1.3522-.6044-1.3522-1.3482V8.5768c0-.7438.6064-1.3487 1.3522-1.3487Z"};
+        const LINES = {
+          star: '<path d="m12 3.5 2.6 5.5 6 .8-4.4 4.2 1.1 6L12 17.1 6.7 20l1.1-6L3.4 9.8l6-.8z"/>',
+          dot: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.5"/>',
+          own: '<path d="M4 20l1-4.5L16.5 4 20 7.5 8.5 19z"/><path d="m14 6.5 3.5 3.5"/>',
+          nodes: '<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M10.8 7.2 6.2 15.8M13.2 7.2l4.6 8.6M7.5 18h9"/>',
+          page: '<path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h4"/>',
+          prompt: '<path d="m4 7 5 5-5 5M12 18h8"/>',
+          wrench: '<path d="M20 7.5a5 5 0 0 1-6.6 4.7L7 18.6A1.8 1.8 0 0 1 4.4 16l6.4-6.4A5 5 0 0 1 16.5 3L14 5.5l.6 3 3 .6L20 6.5z"/>',
+          spark: '<path d="M12 3c.8 5.4 3.2 8.2 9 9-5.8.8-8.2 3.6-9 9-.8-5.4-3.2-8.2-9-9 5.8-.8 8.2-3.6 9-9z"/>',
+          find: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>',
+          rank: '<path d="M7 20V4M3.5 7.5 7 4l3.5 3.5M14 6h7M14 12h5M14 18h3"/>',
+          check: '<path d="M20 11.5V20H4V4h11M8 11l4 4 9-10"/>',
+          words: '<path d="M4 6h16M4 12h9M4 18h12"/><path d="M17 12h3"/>',
+          stack: '<rect x="4" y="4" width="16" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="16" height="6.5" rx="1.5"/><path d="M8 7.2h.01M8 16.7h.01"/>',
+          base: '<ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/>',
+          braces: '<path d="M9 4C6 4 7 8 6.5 10 6.2 11.3 5 12 4 12c1 0 2.2.7 2.5 2 .5 2-.5 6 2.5 6M15 4c3 0 2 4 2.5 6 .3 1.3 1.5 2 2.5 2-1 0-2.2.7-2.5 2-.5 2 .5 6-2.5 6"/>',
+          bars: '<path d="M4 20V11M10 20V4M16 20v-6M21 20H3"/>',
+          tree: '<path d="M12 3v5M12 8H6v4M12 8h6v4M6 12H3.5v4M6 12h2.5v4M18 12h-2.5v4M18 12h2.5v4"/>',
+          window: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.5 6.6h.01M9.5 6.6h.01"/>',
+          hash: '<path d="M9.5 4 7.5 20M16.5 4l-2 16M4.5 9h16M3.5 15h16"/>',
+          pulse: '<path d="M3 12h4l3-8 4 16 3-8h4"/>'
+        };
+        const mark = (k) => (MARKS[k] ? `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${MARKS[k]}"/></svg>`
+          : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${LINES[k]}</svg>`);
+        const KIND_MARK = { b: 'star', w: 'dot', p: 'own' };
+        const skillCard = ([name, sign, line, items], n) => {
+          const big = n ? 0 : 2; // the first card shows its first two large
+          return `<article class="card"><header><span class="sign">${mark(sign)}</span><h3>${esc(name)}</h3></header><p>${esc(line)}</p>
+            ${big ? `<ul class="big">${items.slice(0, big).map(([x, i, k]) => `<li class="${k}"><span class="sign">${mark(i)}</span><span><b>${esc(x)}</b><small>${mark(KIND_MARK[k])}${KINDS[k]}</small></span></li>`).join('')}</ul>` : ''}
+            <ul class="tags">${items.slice(big).map(([x, i, k]) => `<li class="${k}">${mark(i)}<span>${esc(x)}<span class="sr-only">, ${KINDS[k].toLowerCase()}</span></span></li>`).join('')}</ul></article>`;
+        };
+        const personal = cards('personal').sort((a, b) => (b.key === O.firstProject) - (a.key === O.firstProject));
+
+        // A job, all of it: role, company and place, when, and what was done
+        const job = (w) => {
+          const [role, city, ...when] = w.meta.split(', ');
+          const did = w.key === 'immorise' ? [...w.includes.slice(0, -1), w.changed[1].label] : [...w.includes, ...w.changed.map((c, i) => (i ? `${c.label}: ${c.value.toLowerCase()}` : `${c.value}: ${c.label.toLowerCase()}`))];
+          return `<li id="f-${w.key}" style="--c:${w.key === 'immorise' ? '#8fc0e6' : '#e2a951'}"><article>
+              <header><div><h3>${esc(role)}</h3><p>${esc(w.title)}, ${esc(city)}</p></div><time>${esc(when.join(', '))}</time></header>
+              <p class="sum">${esc(w.line)}</p>
+              <h4>What I did</h4>
+              <ul>${did.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+              ${w.key === 'immorise' ? `<p class="tools">${esc(w.includes[w.includes.length - 1])}</p>` : ''}
+            </article></li>`;
+        };
+
+        const icon = (d) => `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+        const CAP = '<path d="M1 6l7-3.2L15 6 8 9.2zM4 7.5v3.3c1.2 1 2.6 1.5 4 1.5s2.8-.5 4-1.5V7.5M15 6v4"/>';
+        const MEDAL = '<circle cx="8" cy="6" r="3.7"/><path d="M5.8 9.2 5 14l3-1.6 3 1.6-.8-4.8"/>';
+        const TALK = '<path d="M2 3h12v8H7.5l-3 2.5V11H2z"/>';
+        const rolls = (text) => `<span class="sr-only">${esc(text)}</span><span data-roll aria-hidden="true">${esc(text)}</span>`;
+        el.innerHTML = `
+          <div class="pin"><div class="hold">
+          <div class="grab" tabindex="0" role="img" aria-label="A globe. Drag it, or use the left and right arrow keys, to turn it"></div>
+          <p class="hint" aria-hidden="true"><svg width="20" height="12" viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 1.5 1 6l4 4.5M15 1.5 19 6l-4 4.5M1.5 6h17"/></svg>Drag to turn</p>
+          <section id="f-start"><div class="wrap">
+            <p class="lead">${rolls(O.lead)}</p>
+          </div></section>
+          <section id="f-about"><div class="wrap"><div class="open">
+            <p class="role">AI Engineer</p>
+            <h2>${rolls('About me')}</h2>
+            <p class="say">${esc(O.about)}</p>
+            <p class="tell">${esc(O.story)}</p>
+            <div class="acts"><button class="btn solid" type="button" id="flatTouch">Get in touch ${icon('<path d="M3 8h10M9 4l4 4-4 4"/>')}</button><a class="btn" href="${D.cvUrl}" download>${icon('<path d="M8 2v8M4.5 7 8 10.5 11.5 7M2.5 13.5h11"/>')} Download CV</a><a class="btn" href="${esc(LINKEDIN_URL)}" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="${esc(GITHUB_PROFILE_URL)}" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+            <ul class="pills">${[
+              ...['berlin', 'damascus'].map((k) => [CAP, `${O.degrees[k]}, ${D.chapters[k].period}`]),
+              ...O.certificates.map((c) => [MEDAL, c]), [TALK, O.languages]
+            ].map(([i, t]) => `<li>${icon(i)}<span>${esc(t)}</span></li>`).join('')}</ul>
+          </div></div></section>
+          </div></div>
+          <section id="f-work"><div class="wrap">
+            <p class="no">02</p>
+            <h2>${rolls('Experience')}</h2>
+            <p class="under">${esc(O.work)}</p>
+            <ol class="line">${cards('work').reverse().map(job).join('')}</ol>
+          </div></section>
+          <section id="f-projects"><div class="wrap">
+            <p class="no">03</p>
+            <h2>${rolls('Projects')}</h2>
+            <div class="doors">${personal.map((p, i) => `<article id="f-${p.key}"${p.key === 'einfach' ? ' class="pale"' : ''}>${room(p.key, p.title, 'door', `<picture>${i ? `<source media="(max-width: 900px)" srcset="${wide(p.key)}"><img src="${picture(p.key)}"` : `<img src="${wide(p.key)}"`} loading="lazy" alt=""></picture>
+              <span class="in"><b>${esc(p.title)}</b><span>${esc(i ? p.sub : p.line)}</span><span class="more">Learn more</span></span>`)}</article>`).join('')}</div>
+          </div></section>
+          <div class="last">
+          <section id="f-skills"><div class="wrap">
+            <p class="no">04</p>
+            <h2>${rolls('Skills')}</h2>
+            <p class="under">${say('scene-skills-line')}</p>
+            <div class="kinds" role="group" aria-label="Highlight skills by where I used them">${Object.entries(KINDS).map(([k, text]) => `<button type="button" class="${k}" data-kind="${k}" aria-pressed="false"><i>${mark(KIND_MARK[k])}</i>${text}</button>`).join('')}</div>
+            <div class="cards">${SKILLS.map(skillCard).join('')}</div>
+          </div></section>
+          </div>
+          <div class="glow" aria-hidden="true"></div>
+          <footer id="f-contact"><h2>${rolls(document.querySelector('#scene-contact h2').textContent)}</h2>
+            <div class="ways"><div class="acts"><a class="btn solid" href="${D.cvUrl}" download>Download CV</a><a class="btn" href="${mail}">${D.email}</a><button class="btn" type="button" id="flatCopy">Copy email</button><span class="role-status" role="status" id="flatCopied"></span></div>
+            <p class="links">${out(GITHUB_PROFILE_URL, 'GitHub')}${out(LINKEDIN_URL, 'LinkedIn')}</p></div>
+          </footer>`;
+
+        el.querySelectorAll('[data-room]').forEach((b) => b.addEventListener('click', (e) => { s.touched = e.detail ? [e.clientX, e.clientY] : null; enterPortal(b.dataset.room); }));
+
+        // ---- the motion. f = screens scrolled. Everything below runs backwards too
+        const $ = (q) => el.querySelector(q), byId = (id) => document.getElementById(id);
+        const RELEASE = 3.3, LIGHT = 1.2, REST = 0.15;              // the first stretch ends here; the last one rests, then is this long (.pin, .last)
+        const STOPS = { top: 0, 'f-start': 1.45, 'f-about': 2.75 }; // where the menu lands inside the first stretch
+        const start = byId('f-start'), about = byId('f-about'), last = $('.last'), skillsBox = byId('f-skills'), end = byId('f-contact'), glow = $('.glow');
+        const hold = $('.hold'), open = $('.open'), grab = $('.grab'), hint = $('.hint'), rest = Array.from(open.children).slice(2), projects = byId('f-projects');
+        const leadLetters = splitLetters($('.lead')), aboutLetters = splitLetters(about.querySelector('h2')), endLetters = splitLetters(end.querySelector('h2'));
+        const titles = ['f-work', 'f-projects', 'f-skills'].map((id) => ({ h: byId(id).querySelector('h2'), letters: splitLetters(byId(id).querySelector('h2')) }));
+        const clamp1 = (x) => Math.max(0, Math.min(1, x));
+        const inOut = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+        const show = (node, a, y) => { node.style.opacity = a.toFixed(3); node.style.transform = y && !reducedMotion ? `translate3d(0, ${y.toFixed(1)}px, 0)` : ''; };
+        const firstScreen = [document.querySelector('.choice'), document.querySelector('.scroll-cue')];
+        const hero = (leave) => ['heroName', 'heroRole'].forEach((id) => {
+          const glyphs = document.querySelectorAll(`#${id} .roll-glyph`);
+          if (glyphs.length) rollTo(glyphs, 1, leave);
+        });
+        let measured = false, over = 0, textEnd = 0, leadEnd = 0;
+        const measure = () => {
+          skillsBox.style.top = `${Math.min(0, window.innerHeight - skillsBox.offsetHeight)}px`; // taller than the screen: hold its end
+          about.firstElementChild.style.transform = '';
+          leadEnd = $('#f-start .wrap').getBoundingClientRect().bottom - hold.getBoundingClientRect().top;
+          textEnd = open.getBoundingClientRect().bottom - hold.getBoundingClientRect().top;
+          // A low screen: About moves up while it holds. On phones the globe comes under the text, so it needs room too
+          over = Math.max(0, textEnd + (window.innerWidth > 900 ? 40 : 200) - hold.offsetHeight);
+          measured = true;
+        };
+        const lit = () => (window.innerHeight * (1 + LIGHT + REST) - last.getBoundingClientRect().bottom) / window.innerHeight - REST; // up to LIGHT
+
+        const s = {
+          picture,
+          on: false, f: 0, target: 0, wet: 0, // f: screens scrolled
+          sink(f) { return Math.min(f, 1.3) * 1.1 + Math.max(0, f - 1.3) * 3.4; },
+          move(f) {
+            if (!measured) measure();
+            const part = (a, b) => clamp1((f - a) / (b - a));
+            const away = part(1.72, 2.0), leave = part(2.88, 3.12);
+            if (f < RELEASE + 1.2) {
+              hero(part(0.05, 0.5));
+              firstScreen.forEach((n) => { const a = 1 - part(0.02, 0.2); n.style.opacity = a.toFixed(3); n.style.visibility = a ? '' : 'hidden'; });
+              rollTo(leadLetters, part(0.78, 1.3), away);
+              start.style.setProperty('--stay', (1 - away).toFixed(3)); // only used where there is no 3D
+              start.classList.toggle('live', f > 1 && f < 1.85);
+              show(open.firstElementChild, part(2.08, 2.22) * (1 - leave), 0);
+              rollTo(aboutLetters, part(2.1, 2.42), leave);
+              rest.forEach((d, i) => { const a = part(2.2 + i * 0.04, 2.42 + i * 0.04); show(d, a * (1 - leave), (1 - a) * 26 - leave * 40); });
+              if (over) about.firstElementChild.style.transform = `translateY(${(-over * part(2.56, 2.8)).toFixed(1)}px)`;
+              about.classList.toggle('live', f > 2.25 && f < 3.1);
+            }
+            titles.forEach((t) => { const top = t.h.getBoundingClientRect().top / window.innerHeight; rollTo(t.letters, clamp1((1 - top) / 0.4), 0); });
+            // the last door: a line of light, then a gap, then the whole screen
+            const u = lit() + f - s.read(), seg = (a, b) => clamp1((u - a) / (b - a));
+            const tall = inOut(seg(0.16, 0.4)), wide = inOut(seg(0.36, 0.98));
+            show(skillsBox.firstElementChild, 1 - seg(0, 0.32), 0);
+            glow.style.visibility = tall ? 'visible' : 'hidden';
+            if (!tall) end.style.clipPath = ''; // closed, but still there for the keyboard and screen readers
+            else {
+              const gap = `calc(${(50 * (1 - wide)).toFixed(3)}% - 1px)`;
+              end.style.clipPath = wide === 1 ? 'none' : `inset(${(50 * (1 - tall)).toFixed(2)}% ${gap})`;
+              glow.style.left = glow.style.right = `calc(${(50 * (1 - wide)).toFixed(3)}% - 22vmin)`;
+              glow.style.opacity = (tall * (0.35 + 0.65 * wide)).toFixed(3);
+              rollTo(endLetters, seg(0.7, 1.08), 0);
+              show(end.querySelector('.ways'), seg(0.96, 1.16), (1 - seg(0.96, 1.16)) * 22);
+            }
+            siteHeader.classList.toggle('in-light', u > 0.33);
+          },
+          // The landscape curls up into a globe that opens over Europe. It can be turned by hand; scrolling brings it home,
+          // then it comes closer, and its dots let go and become the dust of the page
+          stage(U, camera, renderer) {
+            const f = s.on ? s.f : 0, W = window.innerWidth, H = window.innerHeight, desk = W > 900;
+            const now = performance.now(), dt = Math.min(0.1, Math.max(0.001, (now - (s.stagedAt || now)) / 1000)), moved = Math.abs(f - (s.lastF || 0));
+            s.stagedAt = now; s.lastF = f;
+            const seg = (a, b) => clamp1((f - a) / (b - a)), near = inOut(seg(1.66, 2.36));
+            const loose = reducedMotion ? 0 : seg(2.8, 4.2);
+            const col = desk ? el.querySelector('.wrap').offsetWidth / W : 0;
+            const r = (desk ? Math.min((0.80 + 0.34 * near) * H, (0.62 + 0.24 * near) * col * W) / H : (0.96 + 0.40 * near) * W / H);
+            const tan = Math.tan(camera.fov * Math.PI / 360), far = GLOBE_R / (r * tan), rim = 1 / (Math.sqrt(far * far / GLOBE_R / GLOBE_R - 1) * tan);
+            const top = Math.max(H * 0.46, leadEnd + 34) * (1 - near) + (Math.max(H * 0.66, textEnd + 18) - over * seg(2.56, 2.8)) * near; // phones: its top edge below the text
+            const under = 1 - 2 * top / H - rim;
+            const x = desk ? (0.53 + 0.05 * near) * col : 0, y = desk ? -0.03 : under;
+
+            // by hand
+            const hand = s.hand;
+            if (!hand.held) {
+              hand.x += hand.vx * dt; hand.y += hand.vy * dt;
+              const slow = Math.exp(-2.4 * dt), home = Math.exp(-moved * 5.5);
+              hand.vx *= slow * home; hand.vy *= slow * home;
+              if (moved > 0.0005) hand.x -= Math.round(hand.x / (2 * Math.PI)) * 2 * Math.PI; // the short way back
+              hand.x *= home; hand.y *= home;
+            }
+            hand.perPx = 1 / (H / 2 / ((far - GLOBE_R) * tan) * GLOBE_R); // the point under the finger stays under it
+            const time = U.uTime.value, sway = reducedMotion ? 0 : Math.sin(time * 0.16) * (0.10 - 0.07 * near);
+            const arrive = Math.pow(1 - seg(0.05, 1.42), 2.4), tilt = desk ? 0.60 + 0.05 * near : 0.62 - 0.32 * near;
+            const lean = Math.max(-1.25, Math.min(1.25, tilt - 0.35 * arrive + hand.y));
+            hand.y = lean - tilt + 0.35 * arrive;
+            U.uSpin.value.set(0.10 * (1 - near) - 2.7 * arrive + sway + hand.x + 0.3 * loose, lean);
+
+            renderer.getDrawingBufferSize(U.uRes.value);
+            U.uCol.value = col;
+            U.uFrame.value = inOut(seg(0.55, 1.25)) * (1 - seg(2.8, 3.2));
+            U.uGlobe.value = seg(0.05, 1.28);
+            U.uWake.value = seg(1.12, 1.5);
+            U.uFar.value = far;
+            U.uNear.value = near;
+            U.uSlide.value.set(x, y);
+            U.uLoose.value = loose;
+            U.uDrift.value = Math.max(0, f - 4.2);
+            U.uFade.value = reducedMotion ? seg(2.95, 3.5) : 0;
+
+            // the part of the screen that can be grabbed
+            const live = s.on && f > 1 && f < 2.95 && !document.body.classList.contains('in-room');
+            grab.classList.toggle('on', live);
+            if (live) {
+              const px = rim * H;
+              grab.style.cssText = `left:${((x + 1) * W / 2 - px / 2).toFixed(1)}px;top:${((1 - y) * H / 2 - px / 2).toFixed(1)}px;width:${px.toFixed(1)}px;height:${px.toFixed(1)}px`;
+              hint.style.left = `${((x + 1) * W / 2).toFixed(1)}px`;
+              hint.style.top = `${Math.min(H - 54, (1 - y) * H / 2 + px * 0.36).toFixed(1)}px`;
+            }
+            hint.style.opacity = s.on && !hand.used ? (seg(1.3, 1.42) * (1 - seg(1.68, 1.8))).toFixed(3) : 0;
+          },
+          hand: { x: 0, y: 0, vx: 0, vy: 0, held: false, used: false, perPx: 0.002 },
+          read() { return window.scrollY / Math.max(1, window.innerHeight); },
+          go(id, instant) {
+            const box = byId(id);
+            const top = id in STOPS ? (id === 'f-about' && over ? 2.55 : STOPS[id]) * window.innerHeight : id === 'f-contact' ? document.documentElement.scrollHeight : box.getBoundingClientRect().top + window.scrollY;
+            window.scrollTo({ top, behavior: instant || reducedMotion ? 'instant' : 'smooth' });
+          },
+          here() { // the section being read
+            if (lit() > 0.55) return 'f-contact';
+            const f = s.read();
+            return ['f-skills', 'f-projects', 'f-work'].find((id) => byId(id).getBoundingClientRect().top < window.innerHeight * 0.4) || (f > 1.98 ? 'f-about' : f > 0.7 ? 'f-start' : 'top');
+          },
+          open() { document.body.classList.add('in-room'); },
+          // The colour of a project runs out of its door like ink into water, and back in again.
+          // Called every frame by the 3D loop; returns how far the other world has come (0..1).
+          ink(U, target) {
+            const now = performance.now(), dt = Math.min(0.1, (now - (s.inkAt || now)) / 1000);
+            s.inkAt = now;
+            if (reducedMotion) { U.uInk.value = -1; s.wet = target; document.body.classList.toggle('inked', target === 1); return target; }
+            const was = s.wet;
+            s.wet = target ? Math.min(1, was + dt / 1.25) : Math.max(0, was - dt / 1.05);
+            const e = s.wet * s.wet * (3 - 2 * s.wet), W = window.innerWidth, H = window.innerHeight;
+            U.uInk.value = e;
+            if (!s.wet) { if (was) projects.style.maskImage = projects.style.webkitMaskImage = ''; return 0; }
+            if (!was || (was === 1 && s.wet < 1)) { // where it comes from, or where it goes back to
+              const b = el.querySelector(`[data-room="${activeWorldKey}"]`), r = b && b.getBoundingClientRect();
+              const seen = r && r.width && r.bottom > 0 && r.top < H;
+              const at = !was && s.touched && seen ? s.touched : seen ? [r.left + r.width / 2, Math.max(40, Math.min(H - 40, r.top + r.height / 2))] : [W / 2, H / 2];
+              s.touched = null;
+              s.from = at;
+              U.uInkAt.value.set(at[0] / W * 2 - 1, 1 - at[1] / H * 2);
+              U.uInkFar.value = Math.hypot(Math.max(at[0], W - at[0]), Math.max(at[1], H - at[1])) / (H / 2);
+            }
+            document.body.classList.toggle('inked', !!target && s.wet > 0.86);
+            const box = projects.getBoundingClientRect(), reach = Math.max(0, (e * (U.uInkFar.value + 1) - 0.42) * H / 2); // the page gives way just behind the colour
+            projects.style.maskImage = projects.style.webkitMaskImage = `radial-gradient(circle at ${(s.from[0] - box.left).toFixed(1)}px ${(s.from[1] - box.top).toFixed(1)}px, transparent ${(reach * 0.72).toFixed(1)}px, #000 ${(reach + 1).toFixed(1)}px)`;
+            return e;
+          },
+          next(key) { // rooms follow each other in the page's order
+            const keys = Array.from(el.querySelectorAll('[data-room]'), (b) => b.dataset.room);
+            return keys[(keys.indexOf(key) + 1) % keys.length];
+          },
+          close() { document.body.classList.remove('in-room', 'inked'); },
+          chrome() {
+            if (s.on) {
+              const f = s.read();
+              if (!s.loop) s.move(f); // otherwise the 3D loop does it, a little softer
+              siteHeader.style.setProperty('--arrive', clamp1(f / 0.84).toFixed(3));
+              siteHeader.style.setProperty('--read', clamp1(window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight)).toFixed(4));
+              document.body.classList.toggle('quiet', f > RELEASE + 0.7);
+              const from = byId('f-immorise').getBoundingClientRect().top, to = byId('f-tatweer').getBoundingClientRect().top;
+              const drawn = clamp1((window.innerHeight * 0.66 - from) / (to - from)); // it ends at the last job
+              el.style.setProperty('--drawn', drawn.toFixed(3));
+              byId('f-tatweer').classList.toggle('reached', drawn === 1);
+            }
+            siteHeader.classList.toggle('on-page', s.on && s.read() > (over && s.read() < 2.95 ? 2.5 : RELEASE));
+            siteHeader.classList.toggle('past-hero', window.scrollY > window.innerHeight * 0.55);
+            const now = s.on ? s.here() : '';
+            goButtons.forEach((b) => b.toggleAttribute('aria-current', now === `f-${b.dataset.go}`) && b.setAttribute('aria-current', 'true'));
+          }
+        };
+        // Keyboard: focus never lands on something the scroll hasn't brought in yet
+        el.addEventListener('focusin', (e) => {
+          const box = e.target === grab ? start : [start, about, end].find((n) => n.contains(e.target));
+          if (box && s.on && s.here() !== box.id && e.target.matches(':focus-visible')) s.go(box.id, true);
+        });
+
+        // Turning the globe: drag, a little push that runs out, or the arrow keys. A finger going up or down still scrolls
+        const hand = s.hand;
+        grab.addEventListener('pointerdown', (e) => {
+          if (e.button) return;
+          Object.assign(hand, { held: true, used: true, vx: 0, vy: 0, px: e.clientX, py: e.clientY, at: performance.now() });
+          grab.setPointerCapture(e.pointerId);
+        });
+        grab.addEventListener('pointermove', (e) => {
+          if (!hand.held) return;
+          const now = performance.now(), dt = Math.max(0.008, (now - hand.at) / 1000), dx = (e.clientX - hand.px) * hand.perPx, dy = e.pointerType === 'touch' ? 0 : (e.clientY - hand.py) * hand.perPx;
+          hand.x += dx; hand.y += dy;
+          hand.vx += (dx / dt - hand.vx) * 0.4; hand.vy += (dy / dt - hand.vy) * 0.4;
+          Object.assign(hand, { px: e.clientX, py: e.clientY, at: now });
+        });
+        ['pointerup', 'pointercancel', 'lostpointercapture'].forEach((type) => grab.addEventListener(type, () => {
+          if (hand.held && (reducedMotion || performance.now() - hand.at > 90)) hand.vx = hand.vy = 0; // let go standing still
+          hand.held = false;
+        }));
+        grab.addEventListener('keydown', (e) => {
+          const way = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+          if (!way) return;
+          e.preventDefault();
+          hand.used = true;
+          if (reducedMotion) hand.x += way * 0.3; else hand.vx = way * 1.3;
+        });
+        document.getElementById('flatTouch').addEventListener('click', () => s.go('f-contact'));
+
+        // Doors open the first time they are seen
+        if (!reducedMotion && 'IntersectionObserver' in window) {
+          const seen = new IntersectionObserver((list) => list.forEach((x) => { if (x.isIntersecting) { x.target.classList.remove('shut'); x.target.animate([{ clipPath: 'inset(-90px 50%)' }, { clipPath: 'inset(-90px 0px)' }], { duration: 1200, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' }); seen.unobserve(x.target); } }), { rootMargin: '0px 0px -12% 0px' });
+          el.querySelectorAll('#f-projects .door').forEach((d) => { d.classList.add('shut'); seen.observe(d); });
+        }
+
+        // Skills: the cards come up one after the other, their edges catch the light of the cursor,
+        // and the three kinds above them pick out the skills that belong to them
+        const cardBox = $('.cards'), skillCards = Array.from(cardBox.children), kinds = Array.from(el.querySelectorAll('.kinds button'));
+        if (!reducedMotion && 'IntersectionObserver' in window) {
+          const seen = new IntersectionObserver((list) => list.filter((x) => x.isIntersecting).forEach((x, i) => {
+            const slow = { duration: 900, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'backwards' };
+            x.target.classList.remove('shut');
+            x.target.animate([{ opacity: 0, transform: 'translateY(34px)' }, { opacity: 1, transform: 'none' }], { ...slow, delay: i * 110 });
+            x.target.querySelectorAll('li').forEach((li, k) => li.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { ...slow, duration: 600, delay: 220 + i * 110 + k * 35 }));
+            seen.unobserve(x.target);
+          }), { rootMargin: '0px 0px -10% 0px' });
+          skillCards.forEach((c) => { c.classList.add('shut'); seen.observe(c); });
+        }
+        cardBox.addEventListener('pointermove', (e) => skillCards.forEach((c) => {
+          const r = c.getBoundingClientRect();
+          c.style.setProperty('--x', `${(e.clientX - r.left).toFixed(0)}px`);
+          c.style.setProperty('--y', `${(e.clientY - r.top).toFixed(0)}px`);
+        }), { passive: true });
+        let kept = '';
+        const pick = (k) => { cardBox.dataset.only = k; };
+        kinds.forEach((b) => {
+          b.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(b.dataset.kind); });
+          b.addEventListener('pointerleave', () => pick(kept));
+          b.addEventListener('click', () => {
+            kept = kept === b.dataset.kind ? '' : b.dataset.kind;
+            kinds.forEach((o) => o.setAttribute('aria-pressed', String(o.dataset.kind === kept)));
+            pick(kept);
+          });
+        });
+
+        s.place = () => { // no travelling: be where the page is
+          s.f = s.target = s.read();
+          targetScroll = currentScroll = s.on ? 0 : getScrollFrac();
+          s.chrome();
+        };
+
+        const buttons = Array.from(document.querySelectorAll('.choice button'));
+        const viewSwitch = document.getElementById('viewSwitch');
+        const goButtons = Array.from(document.querySelectorAll('[data-go]'));
+        goButtons.forEach((b) => b.addEventListener('click', () => {
+          const to = b.dataset.go;
+          closeIndexDrawer();
+          if (s.on) return s.go(`f-${to}`);
+          if (to === 'work') setActiveProject(WORK_DOORS - 1);
+          if (to === 'projects' && activeProjectIdx < WORK_DOORS) setActiveProject(WORK_DOORS);
+          jumpTo(to === 'contact' ? 0.985 : 0.842);
+        }));
+
+        // Changing sides mid-way lands on the same chapter
+        const STORY = { 'f-start': 0.24, 'f-work': 0.842, 'f-projects': 0.842, 'f-skills': 0.764, 'f-about': 0.352, 'f-contact': 0.985 };
+        s.cross = () => {
+          const from = s.on ? s.here() : null, p = targetScroll;
+          s.set(!s.on, true);
+          if (from) {
+            if (from === 'f-work') setActiveProject(WORK_DOORS - 1, false);
+            if (from === 'f-projects' && activeProjectIdx < WORK_DOORS) setActiveProject(WORK_DOORS, false);
+            const max = document.documentElement.scrollHeight - window.innerHeight;
+            window.scrollTo({ top: from === 'top' ? 0 : storyToScroll(STORY[from]) * max, behavior: 'instant' });
+          } else {
+            s.go(p < 0.19 ? 'top' : p < 0.298 ? 'f-start' : p < 0.7 ? 'f-about' : p < 0.8 ? 'f-skills'
+              : p < 0.942 ? (activeProjectIdx < WORK_DOORS ? 'f-work' : 'f-projects') : 'f-contact', true);
+          }
+          s.place();
+        };
+        viewSwitch.addEventListener('click', s.cross);
+        s.set = (on, byHand) => {
+          s.on = on;
+          document.body.classList.toggle('is-flat', on);
+          buttons.forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.mode === '2d') === on)));
+          viewSwitch.innerHTML = on ? '3D<span class="long">&nbsp;story</span>' : '2D<span class="long">&nbsp;page</span>';
+          viewSwitch.setAttribute('aria-label', on ? 'Switch to the 3D story' : 'Switch to the 2D page');
+          measured = false;
+          if (!on) { // hand the first screen back to the story as it was
+            siteHeader.classList.remove('on-page', 'in-light', 'on-light');
+            hero(0);
+            firstScreen.forEach((n) => { n.style.opacity = n.style.visibility = ''; });
+          }
+          s.place();
+          if (byHand) {
+            lastSyncedP = -1;
+            try { history.replaceState(null, '', on ? '#2d' : window.location.pathname + window.location.search); } catch (_) {}
+          }
+        };
+        buttons.forEach((b) => b.addEventListener('click', () => s.set(b.dataset.mode === '2d', true)));
+        document.getElementById('flatCopy').addEventListener('click', async (e) => {
+          const ok = await copyEmail(null);
+          const btn = e.target, said = document.getElementById('flatCopied');
+          btn.textContent = ok ? 'Copied' : 'Please copy it by hand';
+          said.textContent = ok ? 'Email address copied' : `Copying didn’t work. The address is ${D.email}`;
+          setTimeout(() => { btn.textContent = 'Copy email'; said.textContent = ''; }, 2400);
+        });
+        window.addEventListener('scroll', () => { if (s.on) s.target = s.read(); s.chrome(); }, { passive: true });
+        window.addEventListener('resize', () => { measured = false; if (s.on) { s.target = s.read(); s.chrome(); } });
+        if (document.fonts) document.fonts.ready.then(() => { measured = false; });
+        if (window.location.hash === '#2d') s.set(true);
+        return s;
+      })();
 
       // ================================================================
       // OVERLAY SYNCHRONIZATION (Zero Overlap Story Score: 0% - 100%)
@@ -2725,7 +3566,9 @@
         { el: 'heroRole', from: -1, to: -1, out: 0.012, gone: 0.040 },
         { el: 'heroWords', from: 0.074, to: 0.106, out: 0.140, gone: 0.170 }
       ].map((r) => {
-        const el = document.getElementById(r.el);
+        return { ...r, letters: splitLetters(document.getElementById(r.el)) };
+      });
+      function splitLetters(el) {
         const letters = [];
         el.querySelectorAll('[data-roll]').forEach((line) => {
           const text = line.textContent;
@@ -2747,17 +3590,21 @@
             line.append(w);
           });
         });
-        return { ...r, letters };
-      });
+        return letters;
+      }
       function rollLetters(p) {
         for (const r of rollers) {
-          const n = r.letters.length;
           const enter = r.to < 0 ? 1 : Math.max(0, Math.min(1, (p - r.from) / (r.to - r.from)));
           const leave = Math.max(0, Math.min(1, (p - r.out) / (r.gone - r.out)));
           const key = `${enter.toFixed(4)}|${leave.toFixed(4)}`;
           if (r.key === key) continue;
           r.key = key;
-          r.letters.forEach((g, i) => {
+          rollTo(r.letters, enter, leave);
+        }
+      }
+      function rollTo(letters, enter, leave) {
+          const n = letters.length;
+          letters.forEach((g, i) => {
             const at = n > 1 ? i / (n - 1) : 0;
             const a = Math.max(0, Math.min(1, enter * 1.6 - at * 0.6));
             const b = Math.max(0, Math.min(1, leave * 1.6 - at * 0.6));
@@ -2766,7 +3613,6 @@
             g.style.transform = up === 1 && off === 0 ? '' : `translate3d(0, ${((1 - up) * 108 - off * 108).toFixed(2)}%, 0) rotate(${((1 - up) * 14 - off * 10).toFixed(2)}deg)`;
             g.style.opacity = (Math.min(1, up * 1.6) * (1 - off * off)).toFixed(3);
           });
-        }
       }
 
       let lastSyncedP = -1;
@@ -2810,8 +3656,9 @@
         const rawW = Math.max(0, Math.min(1, (p - 0.942) / 0.036));
         const whiteMixEst = rawW * rawW * (3 - 2 * rawW);
         const onLight = whiteMixEst > 0.52;
-        siteHeader.classList.toggle('on-light', onLight);
+        if (!flat.on) siteHeader.classList.toggle('on-light', onLight);
         chapterRail.classList.toggle('on-light', onLight);
+        chapterRail.classList.toggle('dots', p > 0.798 && p < 0.942);
         vignette.style.opacity = (onLight || worldTargetMix > 0.5) ? '0' : '1';
       }
 
@@ -3260,6 +4107,7 @@
           uniforms: {
             uTime: { value: 0 },
             uWorldMix: { value: 0 },
+            uInk: { value: -1 }, uInkAt: { value: new THREE.Vector2() }, uInkFar: { value: 3 },
             uAspect: { value: window.innerWidth / window.innerHeight },
             uMouse: { value: new THREE.Vector2(0, 0) },
             uThemeWeights: { value: new THREE.Vector4(1, 0, 0, 0) },
@@ -3275,7 +4123,8 @@
           `,
           fragmentShader: `
             uniform float uTime;
-            uniform float uWorldMix;
+            uniform float uWorldMix, uInk, uInkFar;
+            uniform vec2 uInkAt;
             uniform float uAspect;
             uniform vec2 uMouse;
             uniform vec4 uThemeWeights;
@@ -3286,7 +4135,17 @@
               vec2 uv = (vUv - 0.5) * vec2(uAspect, 1.0) * 1.28 + uMouse * 0.055;
               vec3 col = sampleCosmicWorlds(uv, uTime, uThemeWeights);
               float vig = 1.0 - smoothstep(0.45, 1.15, length(vUv - 0.5) * 1.35) * 0.22;
-              gl_FragColor = vec4(col * vig, uWorldMix);
+              float a = uWorldMix;
+              if (uInk >= 0.0 && uInk < 1.0) { // 2D: it spreads from the door in slow, curling fingers
+                vec2 d = ((vUv - 0.5) * 2.16 - uInkAt) * vec2(uAspect, 1.0);
+                float grown = 0.12 + 0.88 * smoothstep(0.0, 0.35, uInk);
+                vec2 curl = vec2(fbm(d * 1.5 + 3.0 + uTime * 0.05), fbm(d * 1.5 + 11.0 - uTime * 0.05)) - 0.47;
+                float way = length(d + curl * 1.5 * grown) + (fbm(d * 4.2 + curl * 3.0) - 0.47) * 0.75 * grown;
+                float front = uInk * (uInkFar + 1.0) + 0.1;
+                a = (1.0 - smoothstep(front - 0.34, front, way)) * smoothstep(0.0, 0.03, uInk);
+                col += col * a * (1.0 - a) * 2.2;
+              }
+              gl_FragColor = vec4(col * vig, a);
             }
           `,
           transparent: true,
@@ -3796,6 +4655,20 @@
           return pts;
         }
 
+        // 0. Only behind the 2D page: a much denser cloud, near and fine. Its fog clears as you leave the first screen
+        const grain = (size, alpha, tint) => ({
+          x: (Math.random() - 0.5) * 60, y: -9 + Math.random() * 18, z: (Math.random() - 0.5) * 60, color: pickDustColor(tint), size, alpha,
+          dx: 0.10 + Math.random() * 0.22, dy: 0.08 + Math.random() * 0.16, dz: 0.10 + Math.random() * 0.2,
+          speed: 0.14 + Math.random() * 0.25, softness: 0.3, spinMax: 0, aspect: 1
+        });
+        const flatBox = { boxSpanZ: 60, boxSpanX: 60, fogScale: 60, nearStart: 1.2, nearEnd: 4.5 };
+        const flatDust = [
+          buildDustPoints({ ...flatBox, count: isNarrow ? 9000 : 34000, fragmentShader: fragMicro, minPx: 1.1, maxPx: 5,
+            sample: () => (Math.random() < 0.1 ? grain(0.05 + Math.random() * 0.06, 0.6 + Math.random() * 0.4, 0.86) : grain(0.026 + Math.random() * 0.04, 0.26 + Math.random() * 0.5, 0.45)) }),
+          buildDustPoints({ ...flatBox, count: isNarrow ? 420 : 1700, fragmentShader: fragMote, minPx: 1.5, maxPx: 12,
+            sample: () => grain(0.06 + Math.random() * 0.09, 0.16 + Math.random() * 0.34, 0.6) })
+        ];
+
         // 1. Deep volumetric micro-speck cloud
         buildDustPoints({
           count: isNarrow ? 1800 : 4400,
@@ -3933,7 +4806,7 @@
 
           const U = {
             uTime: { value: 0 }, uIn: { value: 1 }, uWind: { value: 0 }, uScatter: { value: 0 },
-            uRing: { value: 3.7 }, uProj: sharedDustUniforms.uProjScale, uPr: sharedDustUniforms.uPixelRatio,
+            uSlide: { value: new THREE.Vector2() }, uFrame: { value: 0 }, uCol: { value: 0 }, uGlobe: { value: 0 }, uWake: { value: 0 }, uLoose: { value: 0 }, uFade: { value: 0 }, uDrift: { value: 0 }, uHush: { value: 0 }, uNear: { value: 0 }, uFar: { value: 14 }, uSpin: { value: new THREE.Vector2() }, uRes: { value: new THREE.Vector2(1, 1) }, uRing: { value: 3.7 }, uProj: sharedDustUniforms.uProjScale, uPr: sharedDustUniforms.uPixelRatio,
             uHand: { value: new THREE.Vector3(0, 0, 0) }, uTilt: { value: new THREE.Vector2() },
             uPulse: { value: new THREE.Vector4(0, 0, 99, 0) }, uTurn: { value: 0 },
             uNdc: { value: new THREE.Vector2() }, uNdcOn: { value: 0 }, uAsp: sharedDustUniforms.uAspect
@@ -3943,6 +4816,32 @@
             uniform float uTime, uIn, uWind, uScatter, uRing, uTurn;
             uniform vec3 uHand;
             uniform vec4 uPulse;
+            uniform vec2 uSlide, uSpin; uniform float uFrame, uCol, uGlobe, uFar, uLoose, uFade, uNear, uWake;
+            // 2D: the cloth curls up, its edges first, until it closes into a globe. lon and lat are in radians
+            float curled(float u) { float late = (1.0 - abs(u)) * 0.30; return smoothstep(late, late + 0.70, uGlobe); }
+            vec3 spin(vec3 v) {
+              float c = cos(uSpin.x), s = sin(uSpin.x);
+              v = vec3(v.x * c + v.z * s, v.y, v.z * c - v.x * s);
+              c = cos(uSpin.y); s = sin(uSpin.y);
+              return vec3(v.x, v.y * c - v.z * s, v.y * s + v.z * c);
+            }
+            vec3 ball(vec2 at, float m, out vec3 n) { // in front of the camera, in its own space
+              float k = mix(0.10, 1.0, smoothstep(0.15, 1.0, m)), R = ${GLOBE_R.toFixed(1)} / k;
+              vec2 q = at * k;
+              n = spin(vec3(cos(q.y) * sin(q.x), sin(q.y), cos(q.y) * cos(q.x)));
+              return n * R - spin(vec3(0.0, 0.0, R - ${GLOBE_R.toFixed(1)})) - vec3(0.0, 0.0, uFar);
+            }
+            vec3 dirOf(vec2 at) { return vec3(cos(at.y) * sin(at.x), sin(at.y), cos(at.y) * cos(at.x)); }
+            // The globe comes undone like a dandelion: soft patches let go one after the other. 0 lets go first, 1 last
+            float holds(vec3 d) {
+              vec3 q = d * 2.2 + 0.8 * sin(d.yzx * 2.6 + 0.6);
+              return clamp(0.5 + 0.27 * (sin(q.x + 1.2 * sin(q.y * 1.4)) + sin(q.z * 1.5 - q.y + 1.0)), 0.0, 1.0);
+            }
+            // In the 2D page the landscape stays wide and grows quiet behind the words. n is -1..1 on the screen
+            float frame(vec2 n) {
+              float a = uCol > 0.0 ? mix(0.16, 0.92, smoothstep(-0.55 * uCol, 0.55 * uCol, n.x)) : mix(0.9, 0.16, smoothstep(-0.55, 0.05, n.y));
+              return mix(1.0, a, uFrame);
+            }
             // Soft folds from bent sine waves: smooth, endless, and the same on every graphics card
             float fold(float a) { return 1.0 - abs(sin(a)); }
             vec2 bend(vec2 p) {
@@ -3978,20 +4877,27 @@
           const veilMat = new THREE.ShaderMaterial({
             uniforms: U, transparent: true, depthWrite: false, depthTest: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending,
             vertexShader: SHEET + `
-              varying vec3 vP; varying vec3 vV; varying vec2 vS;
+              varying vec3 vP; varying vec3 vV; varying vec2 vS; varying vec3 vN; varying vec3 vD; varying vec4 vG;
               void main() {
                 vec2 s = vec2(position.x, position.y + 0.5);
+                vec2 at = vec2(s.x * 3.14159265, (s.y - 0.5) * 3.14159265);
                 s.y = pow(s.y, 1.5);
                 vec3 p = sheet(s);
                 vS = s; vP = p;
                 p.y += uWind * uWind * 2.5;
                 vec4 mv = modelViewMatrix * vec4(p, 1.0);
                 vV = (inverse(modelViewMatrix) * vec4(0.0, 0.0, 0.0, 1.0)).xyz - vP;
+                float m = uGlobe > 0.0 ? curled(s.x) : 0.0;
+                vN = vec3(0.0, 0.0, 1.0);
+                if (m > 0.0) mv.xyz = mix(mv.xyz, ball(at, m, vN), smoothstep(0.0, 0.62, m));
+                vD = dirOf(at);
+                vG = vec4(-mv.xyz, m);
                 gl_Position = projectionMatrix * mv;
+                gl_Position.xy += uSlide * m * gl_Position.w;
               }`,
             fragmentShader: SHEET.trimStart() + `
-              uniform float uPr;
-              varying vec3 vP; varying vec3 vV; varying vec2 vS;
+              uniform float uPr; uniform vec2 uRes;
+              varying vec3 vP; varying vec3 vV; varying vec2 vS; varying vec3 vN; varying vec3 vD; varying vec4 vG;
               void main() {
                 vec2 p = vP.xz; float e = 0.09;
                 float h = land(p);
@@ -4019,8 +4925,19 @@
                 a *= 1.0 + uHand.z * 0.5 * exp(-hd * hd * 0.16);
                 float pd = length(p - uPulse.xy);
                 a += uPulse.w * 0.07 * exp(-pow((pd - uPulse.z * 9.0) * 0.8, 2.0)) * exp(-uPulse.z * 0.9);
+                if (vG.w > 0.0) { // as a globe: dark in the middle, light along its edge, the same silk running over it
+                  float face = dot(normalize(vN), normalize(vG.xyz));
+                  float sun = 0.5 + 0.5 * dot(normalize(vN), normalize(vec3(0.62, 0.62, 0.45)));
+                  float g = pow(1.0 - clamp(face, 0.0, 1.0), 3.2) * smoothstep(0.0, 0.10, face) * (0.10 + 0.95 * sun * sun) + 0.020 + silk * 0.05 * sun + weave * 0.10;
+                  float seen = smoothstep(-0.02, 0.05, face);
+                  float held = holds(normalize(vD)) * 0.30;
+                  g *= seen * (1.0 - uFade) * (1.0 - smoothstep(held, held + 0.30, uLoose)); // the glass goes with its dots
+                  float hem = (1.0 - smoothstep(0.78, 1.0, abs(vS.x))) * smoothstep(0.0, 0.10, vS.y) * (1.0 - smoothstep(0.88, 1.0, vS.y));
+                  g *= mix(hem, 1.0, smoothstep(0.80, 1.0, uGlobe)); // no hard edge while the cloth is still open
+                  a = mix(a, g, smoothstep(0.25, 0.95, vG.w));
+                }
                 a = 0.62 * (1.0 - exp(-a / 0.62)); // no slope ever burns out to flat white
-                a *= smoothstep(0.0, 1.0, uIn) * (1.0 - smoothstep(0.05, 0.58, uWind));
+                a *= smoothstep(0.0, 1.0, uIn) * (1.0 - smoothstep(0.05, 0.58, uWind)) * frame(gl_FragCoord.xy / uRes * 2.0 - 1.0);
                 vec3 col = mix(vec3(0.72, 0.77, 0.86), vec3(0.98, 0.985, 1.0), clamp(lit * 0.8 + centre, 0.0, 1.0)) * 1.4;
                 float grain = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(0.06711056, 0.00583715)))) - 0.5;
                 gl_FragColor = vec4(max(col * a + grain / 255.0, 0.0), 1.0);
@@ -4059,35 +4976,58 @@
 
           // ---- the dust: the four kinds that float in the void, mostly fine
           const N = small ? 30000 : 110000;
-          const seat = new Float32Array(N * 3), rnd = new Float32Array(N * 4), dust = new Float32Array(N * 4), tone = new Float32Array(N * 3), away = new Float32Array(N * 3);
+          const STAY = small ? 2400 : 8500; // these stay for good, as dust in the void
+          const seat = new Float32Array(N * 3), rnd = new Float32Array(N * 4), dust = new Float32Array(N * 4), tone = new Float32Array(N * 3), away = new Float32Array(N * 3), globe = new Float32Array(N * 3);
+          // Land and sea in half degrees, as run lengths (Natural Earth, public domain; made by land.py)
+          const LAND = 'k0k0k0k0k0k0k0k0k0k0k0k0k07j06010ubg5g110x1fb758060116080801010307011eb84x1k05280301050847016h4r05041b0702012r3h0109060c011e0208024o4o0a0317042v3b07010505060202010502040s020p0a4l4n0i0206020p062t1x08010914040101050304071s0c4l4n0j010v0c2j01031k0602010204010h3l0h4g45050i0i010k0h2m1o0h010104053v0b03034a3t030a0a03040513062v1p0m4804020a453q070a0a03060607020o052w03011s0301080305490a03010101413n010107080106030201050705010504010f0d2w1v0905064f02473d070l020h010902040j0d01012x1t070a014d09443a0a030109020801060202010308050p0g2q03021x022q061s0d01073t370801020107060407040109040d070207040j2r02014f0e1i04020v1e012a390101010103020b0309050b050104070809020113284b0e1g1a1701030e1z3h0n020306060206020q162601034301010914010a1h1b0g02091n3n080t05030o1a2346091g1g1g030h041o330a02023d2345071k1b04031h0226340g0j030808030a050603040106181z45071c1i020804020e030v0522330l0c07070704090406020h161v47070q030i25090b0p0421320r02030206050c02070506020a0108141w45070q0705010701022p0n0720300d020k0106070a02030808010l131v44070q0904010307022o0k0k1p3308030t0a060204070x101v43080q080204012z06010d0l1o000515021t02090r0b01040707110y01011j0107440101050m0b020i012l05141i02140g1w0t0e0807140t1m03052f03010c1b080j0c020i014815100w10020l0v090a07150p1q02022b01030j1j020f0b034s140y180g0d02030204080w050203080d0703020201010k0p06011l2a0u1h07080b024u04030704020d060x1e050z050i010905080208020107080501020l0q02041g290102110q040k0a0509035a040h0100030o2w02090205010101020102020103060208010405080a01010g0t01021f291a0m0207020703020f03080305015p00050m2x0b080c05030d020101080a04020f0q1d2d01011d0a05081a025v00090m33020o010f020b08050102020g0m162n1g0605041d035v000a0m4l0903060j0i152o1i0503041d045w000b01050i4h0i0n0g132n1j071i035y000k0705044802040h0f010a0g110n030a051j170407037p0001010h054j010301010j0d04060i0y0p05020d1h190a7s000107080a4g02050c0l04030m0p0z0i1f0j070j0b7s09060c4e0209080p0r0n0x0k1e0l060l0305027r010d010o42030a0703060h0q0n110e1e0n040p047t03123y060603040g0g0q0m100201081f01010m048p020j03090201410a020c020b0802050r0k2q0m058s010u430g030m0803010t0h2p0o058t010t420h0206010306010309050w0g1x020o0o077x010o080s420q01030c0d020u0f1y010n0p087m0306020l0b0s400w0e180d2n0p087i0703050i0e0u0r0106032w0x0h170a2o0p077i0801040j0g0q03010p0208052t0y0g090112052b010c0r0201030906700e0a05020j0r010401030i02050h2l0y0g08033u0s0i710d050x100g04020o2h0x0i07043t0r0a6o0501010108070a070x1003020c0v2h0u0k04073b010h08030d096o0z0602010w190702020u2g0u0v330201050j04060b0a02026i0z0710180503030w2g0v0u310103070r0a04010601036h0x0c0y170404040x04012a03010s0u300101090m03030a02020504016f0y0d0y1505172m0o0u32080l050409086j0z0e0y13051b2l0g03040v32070l0603070a6i0z0g0x10051f2o0i0x30090k0501070d6g110d100y02020101011g2u09122u0402070k080h6e130d08010r0u041o02022q05182q06010201050j0401020a03036f04010z0d100s011y2o06182n0904070h050204036s030205010p0a130q021u02032p06192l0806060f01017c04010q08140m031y02032p051a2k08030a0a7o0p08142o01042o051b2k07030c067q0p05170b012d01052m061a2i08040c067q0q041704042o2n03192k05060c057s0q03182w3w02032v0b037o02030q02192v3v03032u0b027q03030p011b2w3s05022u0201010a7q03040m021c2y3c05030a05347s030420303902030304060a2w7w03051z323402080a0b2r02017y030222333201090b0c2o82040222333c0a0e2p7z050123333b0j0102032s7v060222343c06010e012u26020o064r070321343f0203391s0208050m084q080123343k391r0604050l0a4p0o011o343901083c0r020x050u084r09020a021r343602073e0s040u0803050j084r0a0308011t343403043i0k0206050s0j0h074r0b0504011v3331080236010c0i0507040q0m0g074p0c081x33303f0p03030807050n0o0f084m0c0a1x33303f0o0c010306070l0q0d0a4e03010d082033303f0p0a020406090i0r0d094c0j0104022134303e0o0b020508070h09070b0e080102480k0226342w3i0m0e010707060l030b080g0b470l0225332w3j0k0e04080803090101020303150701023p010g0l0325332t3m0j0g030a0401020209041b073r030e0m0424342s3m0i05020a020c020607061b083o040402060p0424342r3m0j0h020d020706051a093n050206040p0424352p3n0j0w01080705190a3j070107070m0425362o3o0h0r0103030808031a0a3k0e070m0326372m3p0h0q060a06020104180a3m0301080101060k0426372l3q0f0l0207040c030401031a083t08060e01020626382k3v090a0g07010f01091b043t09070e0926382k3w020b0k12020403044q0b060d0927392k3v02080o1e4o0d060a01020a263a2h3x07020p0p050d03044n0e06060g273a2h3w0z1702054n0d04070f2a3b2e3x0y1f4q0h01030401062f3f283y111d4q0k02010501022g3h253x141b4r0b0205082l3h243x1a0e040o4s0h052o3i213y1e09080m4t0h032p3i203z1e090b0i4v0g032p3j03031t3y1h070f0505024x0h012q3k03031r3z1l035n393k03031g0209407a393l03031a080202053y390440373m04010z08040c043x39053z383n03020x0p053h010701053b053x393o03020u0r053j010401043d053x0f012t3m05040r0s053r2l040r053v3a3n05030q0u053p2n030s063s3b3o05030q0t053p2n040s0705023i0g012v3r03030p0u0405013h2q040s0b01013i0f012w3s02030p0v033n2q040s01010901023h3c3s02050m0x013n2s040t070308060202022y3d3r04050l12023h2s040t06040l2w0402383t03050k13013g2u040t01090k2u0502393u03050j4j2v06130k2r0503393w01060i4j2v06150j2p060339440h0r093i2x06150l2j09023a440h0q0302083e2z05160i1801180e013a450g0t0105063c3004150k1405163q450g0f070g050501343004140m04010t0a0w03033u1a022t0h0d070i06393004130n02030s0b0t05023v1c012s0i0c060k07373005100t0s0c0s07013v1c022r0i0c060s072z30060z0t0r0f0p06043u1c022s0i0a070t082x30070y0t0p0h0p05043v480h060101080t092x2z070w0w0n0j0o05043v490v0j040409020102042r31060u0x0m0l0o05020l04374c0s0l013e32060r0z0l0m0o0s04374e0q4032070q0z0j0o0p0r04374g0n4033070m130j0o0q0q04374j0k1h012i34060k160g0p04030l0o04384m02050j3r340101040j170e0t01040m0n03394u0j3b010d36050i190c0z0n0m03394v0j3n39040e1c0c100m0m04384w0i3o39030c1f0b100n0m0536500d3q3902091i0c0z0n0n01010533520b3p3b01051m0c1003020h0m0203023455083p3g0h01160b0o010b03020h0n0104023356070n02313c0k01160a0p010a04040f0n01030201023157060m0202022z3a0f011d090p010a04060d0p0104023158050j0402052y3a09061d091102070c0q0202033158050g0f070402012k3a030b1e08100308090m0204063258060f07010c020402012l3n1e0712020a050o0106073059060e07020j2n3m1e06020110020b030o0107040201305c040404040v2m3l1f0502020z0309030o0108020401305d080103020v2n3k1g0403020y040a010o010d042z5e0603122l3i1i0203040x0518082z5h0303132k3i1n040z0317092z5i0105132l3f1o050z02170103052z5p132l3e1p040z040u020901030301012z5p152l0q042h1q0311040s030d03315p1c2f0m082g2u060q050d01315p1e2e0i0b2f2l0505070o083d5p1f2f040o2d2n0505060m083f5p1g370105262o0504060l090g012y5p1h3b0101242q05040509010a083h5p1h3e222s0503050j093h5o1i3e212q01030503040g0d3g5n1k3c212w0503040e0e0k012v5m1m3b1z2z0702020a03010e0j012w5m1m3b1y2x0202070202090k0401060105032u5k1o3b1w300102090b0i040a05022v5k1p3a1v340a0a0h0501060107012w4x010l1s371v36080201080h04010e0204022q4x030j1v331v38070b0h0402020407030401010503012g5i1z311u350103080a0f05080e082j5i212z1t3a080102080d050602010203030104010304040101032b5i21301r3c0b070d05060l0404070d011u5j2601022s1p3d0c0102030d05060d010606020b255j2b2r1n3f090301070301060404010307020205040l0h011k5i2d2r1m3g080h02010106020103080102010802010l1z5h2f2r1k3i070r0202030o0k0d031i5h2h2q1j3j060r02020101010r0j0b031i5i2j2n1i01013k040r0203020t0h0a0205011e5i2k2m1i3n0101011h010202060i020706011e5i2k2n1i3o051g02070j030209021c5k2i2n1i3n0902031801080i0g011c5l2i2n1h3q0e10010d0h0k01195l2i2n1h3t0d0n0109010d0j0i010301165m2g2p1g3y0a01010203020203050p03020705050h020201155m2g2o1h47010106020406040r0606040o01125n2e2p1h4p040v03080501010j010101115n2e2p1i4e030603190501010h03125o2c2r1i4f0106021c041n5o2a2t1i4l01110113010z5p292t1i510101020i02225p282u1i05014t0302030g02225q272u1i0h014j0c0904215r252u1j0h024h0c0a04215r232v1k0g034g0d0a04210f015b232v1k0f044f0d01010904215r232v1l0e054704030d010109061z5s222u1m0d064507020c0c071y5t212u1l0d07440n0b0816010q5v1z2u1l0b09440p09081x5x1x2t1l090b430t070817020n015z1v2t1k0a0b4101010u0101030a1t03601u2t1i0b0b410z030a1w1p014b1t2t1g0d0b411c1r0203631q2v1e0e0b411d1q0203631q2v1d0f0b401e19010l631q2w1a0i09411f1u631p2y180j093z1j1s631p2y180i090i013d1p0u010v631o30170i093s1t0v0203010p641m31170h0a0e013b1w0v020s641m32170g0a3o1y0w020r631m34160f0a3o210w010q631l35160g093n231m631g3a160g083o231m631f3b160g083o241l631b3f160g083o251k631a3g150i073o261j63193h120m043r271h62193j104i261i62193j104g281i62193j104h271i62193j104i271h62193k0y4j271h611a3l0x4j271h61193n0v4l261h61183o0u4n251h61173q0s4o251h61173q0s4o241i601501013s0q4p241i61153t0p4r231i61133w0n4s0s04171i61133w0m4t0o0c121j61123x0l4u0j0i101k60133x0j4w0h0l06010r1l6011400g4x0i0m04010s1l600r0109400756090v03020r1m600s030444015c050y010301010p18010d5z0vas01020o19030b5z0uas03020n1a020b5y0wax0l1c020a5y0xaw0l1d010101085x0xax0l1d03085x0waz0j1e040202035x0wb10d1i08035x0tb80203021k07045x0nd406065x0nd505065w0nbp011h04065w0obh0204011d010403075w0ibn081b08085w0ibo071a060b5w01020ibl0719060c5v02010jbm051a050d5v02010hbo0419060e5y0gd0080e5w0icy070h5v0icy080h5v0gcz080i5u0fd0090i5t0gd1060k5t0hdq5v0icy010o5u0jdn5t0idp5t0hdq5t0g7k04635t0g7m01645t0edt5t0ddu5u0c0k01d95u0c0g06d85u0d0i01da5w0bdt5x050105ds5x060105dr600b1m02c1610c02011j01c06406dqk0k0k0k0k0k0k0k0k0k0k0k0k06q01d96m01dd6t010103d26p05d66j010208d66g07dd6g05df6c01020591010n013q6d09670b290108090a080v0802022g670202056901030d1k020416020b0e09050p2466086701030l1e3d1z66010204651a02010o3m1v6a045z1j0i3s1u610206085d020c1o0g4a1e6004050901015905091o0f4j175t020506010d4b020x0a021o0901034p146006010d3i0105010901060804010e0206230a4x125s050505020c01012y0404020a01010w0307062b0550010b0p5x0b010d2t0302080103053s065e0n4f0102011a0f020c2r4e065l0i4c0d1a08030d2q4e045l0k4a010m0202020w020201050e2l4i025o0k2y021a0z09040605040n2ga70p2y05030502010w2c280108a50s2o010d0202040702030304020i292801070102a10u2g0a040v03030k252ga201010w282502232ga30z1w02014f2aae0y1q4h27ao0y1m020102033w060827aq0z18090706023w2day06010q174r1f030mb205040n1a4e05010f010z0b0gb90r0x020d4204070f050y0e0fb405010q0w080g3x02080a0402020y0f0d04030401am1311050k420903050409020i0g0m0504ag131n450j0107060c0k0pan131q44010103050e060b0a0ray120w030c4z1fb9121f5414be0z1g540f0h03bk0x0x010g560acg0q0h0d03020a5d04cn0n0oj20a05ju010n0oipk0k0k0k0k0k0k0k0k0k0', dryland = new Uint8Array(720 * 360);
+          for (let i = 0, at = 0, row = 0, on = 0, x = 0; i < LAND.length; i += 2) {
+            const n = parseInt(LAND.slice(i, i + 2), 36);
+            if (on) dryland.fill(1, at, at + n);
+            at += n; x += n; on ^= 1;
+            if (x === 720) { x = 0; on = 0; row++; }
+          }
+          const isLand = (lon, lat) => dryland[Math.min(359, Math.floor((0.5 - lat / Math.PI) * 360)) * 720 + (Math.floor((lon / Math.PI * 180 + GLOBE_LON + 540) * 2) % 720)];
           const ROW = Math.round(Math.sqrt(N * 0.62 * 1.9)), COLN = Math.floor((N * 0.62) / ROW);
           for (let i = 0; i < N; i++) {
+            const o = (i * 7919) % N; // shuffled, so that the first STAY grains are spread over everything
             const woven = i < ROW * COLN; // most grains sit in rows, which is what makes it a mesh
-            seat[i * 3] = woven ? ((i % ROW) + 0.5 + (Math.random() - 0.5) * 0.22) / ROW * 2 - 1 : Math.random() * 2 - 1;
-            seat[i * 3 + 1] = woven ? (Math.floor(i / ROW) + 0.5 + (Math.random() - 0.5) * 0.22) / COLN : Math.random();
-            rnd.set([Math.random(), Math.random(), Math.random(), Math.random() * Math.PI * 2], i * 4);
+            seat[o * 3] = woven ? ((i % ROW) + 0.5 + (Math.random() - 0.5) * 0.22) / ROW * 2 - 1 : Math.random() * 2 - 1;
+            seat[o * 3 + 1] = woven ? (Math.floor(i / ROW) + 0.5 + (Math.random() - 0.5) * 0.22) / COLN : Math.random();
+            rnd.set([Math.random(), Math.random(), Math.random(), Math.random() * Math.PI * 2], o * 4);
             const k = Math.random(), lead = Math.random() < 0.07;
             const kind = k < 0.955 ? 0 : k < 0.990 ? 1 : k < 0.9925 ? 2 : 3;
             const size = kind === 0 ? (lead ? 0.045 + Math.random() * 0.045 : 0.018 + Math.random() * 0.030)
               : kind === 1 ? 0.05 + Math.random() * 0.09 : kind === 2 ? 0.20 + Math.random() * 0.34 : 0.09 + Math.random() * 0.12;
             const alpha = kind === 0 ? (lead ? 0.62 + Math.random() * 0.38 : 0.16 + Math.random() * 0.46)
               : kind === 1 ? 0.20 + Math.random() * 0.45 : kind === 2 ? 0.05 + Math.random() * 0.10 : 0.16 + Math.random() * 0.34;
-            dust.set([kind, kind === 3 ? 3.5 + Math.random() * 2.5 : 0.14 + Math.random() * 0.4, size, alpha], i * 4);
+            dust.set([kind, kind === 3 ? 3.5 + Math.random() * 2.5 : 0.14 + Math.random() * 0.4, size, alpha], o * 4);
             const c = pickDustColor(0.72);
-            tone.set([c.r, c.g, c.b], i * 3);
-            away.set([gaussRand(), gaussRand(), Math.random()], i * 3);
+            tone.set([c.r, c.g, c.b], o * 3);
+            away.set([gaussRand(), gaussRand(), Math.random()], o * 3);
+            // its place on the globe: straight above its place on the cloth, or on the nearest coast
+            let lon = seat[o * 3] * Math.PI, lat = Math.asin(seat[o * 3 + 1] * 2 - 1), dry = isLand(lon, lat);
+            if (Math.random() < 0.30) { // home is denser: Europe, North Africa, the Middle East
+              for (let k = 0; k < 14 && !(k && dry); k++) { lon = gaussRand() * 0.62; lat = Math.min(1.5, 0.73 + gaussRand() * 0.36); dry = isLand(lon, lat) * 2; }
+            } else if (!dry && Math.random() < 0.72) {
+              for (let k = 1; k <= 18 && !dry; k++) {
+                const lo = lon + gaussRand() * k * 0.045, la = Math.max(-1.5, Math.min(1.5, lat + gaussRand() * k * 0.03));
+                if (isLand(lo, la)) { lon = lo; lat = la; dry = 1; }
+              }
+            }
+            globe.set([lon, lat, dry + (o < STAY ? 0.25 : 0)], o * 3);
           }
           const dustGeo = new THREE.BufferGeometry();
           dustGeo.setAttribute('position', new THREE.BufferAttribute(seat, 3));
           dustGeo.setAttribute('aRnd', new THREE.BufferAttribute(rnd, 4));
           dustGeo.setAttribute('aDust', new THREE.BufferAttribute(dust, 4));
           dustGeo.setAttribute('aColor', new THREE.BufferAttribute(tone, 3));
+          dustGeo.setAttribute('aGlobe', new THREE.BufferAttribute(globe, 3));
           dustGeo.setAttribute('aAway', new THREE.BufferAttribute(away, 3));
           const dustMat = new THREE.ShaderMaterial({
             uniforms: U, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
             vertexShader: SHEET + `
-              attribute vec4 aRnd; attribute vec4 aDust; attribute vec3 aColor; attribute vec3 aAway;
-              uniform float uProj, uPr, uNdcOn, uAsp; uniform vec2 uNdc;
+              attribute vec4 aRnd; attribute vec4 aDust; attribute vec3 aColor; attribute vec3 aAway; attribute vec3 aGlobe;
+              uniform float uProj, uPr, uNdcOn, uAsp, uDrift, uHush; uniform vec2 uNdc;
               varying vec3 vColor; varying float vAlpha; varying float vKind; varying float vSoft; varying float vAngle;
               mat2 rot(float a) { float c = cos(a), s = sin(a); return mat2(c, s, -s, c); }
               void main() {
@@ -4145,9 +5085,69 @@
                 vAlpha = aDust.w * shade * near * twinkle * leave * smoothstep(0.1 + aRnd.x * 0.5, 0.5 + aRnd.x * 0.5, uIn);
 
                 vec4 clip = projectionMatrix * mv;
+                float gm = 0.0, gone = 0.0;
+                if (uGlobe > 0.0) {
+                  float roam = step(0.62, fract(aRnd.x * 9.7 + aRnd.y * 5.3)); // these take the long way: a wide spiral round the globe
+                  float after = (1.0 - abs(position.x)) * 0.16 + aRnd.z * 0.20;
+                  gm = mix(curled(position.x), smoothstep(after, after + 0.64, uGlobe), roam);
+                  if (gm > 0.0) { // 2D: from the cloth onto the globe, land bright and sea faint, and off into the void again
+                    vec3 d = dirOf(aGlobe.xy), n, G;
+                    float over = pow(aRnd.y, 22.0) * 0.55, open = 1.0 - gm, on; // a few float above it
+                    if (roam > 0.5) {
+                      float w = open * open * 5.2, c = cos(w), s = sin(w);
+                      vec3 L = vec3(d.x * c - d.z * s, d.y, d.z * c + d.x * s) * ${GLOBE_R.toFixed(1)} * (1.0 + over * 0.2 + open * (0.35 + 1.5 * aRnd.y));
+                      L.y *= mix(1.0, 0.16, smoothstep(0.0, 0.8, open));
+                      n = spin(d);
+                      G = spin(L) - vec3(0.0, 0.0, uFar);
+                      on = smoothstep(0.0, 0.48, gm);
+                    } else {
+                      G = ball(aGlobe.xy, gm, n) + n * over;
+                      on = smoothstep(0.0, 0.62, gm);
+                    }
+                    float face = dot(n, normalize(-G));
+                    vec3 V = mix(mv.xyz, G, on) + n * sin(on * 3.14159265) * aRnd.x * 0.9;
+                    clip = projectionMatrix * vec4(V, 1.0);
+                    float sun = 0.5 + 0.5 * dot(n, normalize(vec3(0.62, 0.62, 0.45)));
+                    float shine = aGlobe.z > 0.5 ? min(1.0, (0.55 + 0.75 * aDust.w) * (0.45 + 0.85 * sun)) : 0.10 + 0.12 * aDust.w;
+                    if (aGlobe.z > 1.5) shine *= mix(0.34, 1.0, uNear); // home lights up as it comes closer
+                    // once it is whole, the land lights up in a wave that starts at home
+                    float trip = acos(clamp(dot(d, vec3(-0.12, 0.70, 0.70)), -1.0, 1.0)), wave = uWake * 3.9;
+                    shine *= mix(1.0, mix(0.30, 1.0, smoothstep(trip - 0.1, trip + 0.5, wave)), smoothstep(0.6, 1.0, gm));
+                    shine += (aGlobe.z > 0.5 ? 0.9 : 0.12) * exp(-pow((trip - wave) * 5.0, 2.0)) * smoothstep(0.0, 0.05, uWake) * (1.0 - uWake);
+                    shine *= mix(smoothstep(-0.02, 0.22, face), 1.0, 0.55 * roam * smoothstep(0.0, 0.25, open)) * twinkle * (1.0 - smoothstep(aRnd.x * 0.45, aRnd.x * 0.45 + 0.55, uFade));
+                    vAlpha = mix(vAlpha, shine, smoothstep(0.2, 0.9, gm));
+                    float big = ((aGlobe.z > 0.5 ? 2.0 + uNear * 0.5 : 1.15) + aRnd.y * 0.9 + (aDust.x > 0.5 ? 0.8 : 0.0)) * uPr;
+                    gl_PointSize = mix(gl_PointSize, big, smoothstep(0.2, 0.9, gm));
+
+                    if (uLoose > 0.0) { // it lets go, floats off, and is dust in the void
+                      float first = holds(d) * 0.30 + aRnd.z * 0.16;
+                      float own = clamp((uLoose - first) / 0.54, 0.0, 1.0);
+                      gone = own * own * (3.0 - 2.0 * own);
+                      vec2 half_ = vec2(1.0 / projectionMatrix[0][0], 1.0 / projectionMatrix[1][1]);
+                      float deep = mix(3.2, 26.0, pow(aAway.z, 0.8));
+                      vec2 spot = vec2(fract(aRnd.x * 7.13 + aRnd.y * 3.71), fract(aRnd.y * 9.17 + aRnd.w * 1.31)) * 2.4 - 1.2; // anywhere on the screen
+                      vec2 here = clip.xy / max(clip.w, 0.1) + uSlide;
+                      spot = mix(spot, clamp(here * 1.35, -1.2, 1.2), 0.22);
+                      spot.y = mod(spot.y + uDrift * 7.0 / deep + 1.2, 2.4) - 1.2; // it goes up with the page, near dust faster
+                      vec3 T = vec3((spot + vec2(sin(uTime * 0.13 + aRnd.w), cos(uTime * 0.11 + aRnd.w * 1.7)) * 0.03) * half_ * deep, -deep);
+                      float lift = sin(own * 3.14159265);
+                      vec3 air = vec3(sin(d.y * 4.0 + uLoose * 3.0), sin(d.z * 3.4 + d.x * 2.0 + 1.0), cos(d.x * 3.6 - uLoose * 2.0)); // neighbours share the same air
+                      vec3 W = mix(V, T, gone) + (n * 0.9 + air * 1.3 + aAway * vec3(0.5, 0.5, 0.0)) * lift;
+                      clip = projectionMatrix * vec4(W, 1.0);
+                      float dd = max(-W.z, 0.1), mote = clamp(aDust.z * uProj / dd, 1.1 * uPr, (aDust.x > 1.5 && aDust.x < 2.5 ? 30.0 : 9.0) * uPr);
+                      gl_PointSize = mix(gl_PointSize, mote, gone);
+                      float stays = step(0.1, fract(aGlobe.z));
+                      float calm = aDust.w * mix(0.85, 0.45, smoothstep(6.0, 26.0, dd));
+                      vAlpha = mix(vAlpha, calm * smoothstep(0.7, 2.6, dd), smoothstep(0.0, 0.85, own));
+                      vAlpha *= mix(1.0 - smoothstep(0.30 + aRnd.x * 0.32, 0.52 + aRnd.x * 0.36, uLoose), 1.0, stays) * (1.0 - uHush);
+                    }
+                  }
+                }
+                clip.xy += uSlide * gm * (1.0 - gone) * clip.w;
+                vAlpha *= mix(frame(clip.xy / max(clip.w, 0.001)), 1.0, gone);
                 if (uNdcOn > 0.002 && clip.w > 0.2) { // the hand parts the dust and leaves a swirl
                   vec2 d = (clip.xy / clip.w - uNdc) * vec2(uAsp, 1.0);
-                  float g = exp(-dot(d, d) / 0.045) * uNdcOn * (0.25 + 0.75 * m);
+                  float g = exp(-dot(d, d) / 0.045) * uNdcOn * (0.25 + 0.75 * m + 0.25 * gm);
                   vec2 push = (d * 0.75 + vec2(-d.y, d.x) * 0.85) * g;
                   clip.xy += push / vec2(uAsp, 1.0) * clip.w;
                   vAlpha *= 1.0 + g * 0.7;
@@ -4193,24 +5193,28 @@
 
           return {
             update(p, t, dt) {
-              const live = p < 0.216 && worldMix < 0.98;
+              const live = (flat.on ? !reducedMotion || flat.f < 4.6 : p < 0.216) && worldMix < 0.98;
               group.visible = live;
               if (!live) return;
               if (start === null) start = t;
               U.uTime.value = reducedMotion ? 12 : t + 12;
+              flat.stage(U, camera, renderer);
+              U.uHush.value = worldMix;
+              dustGeo.setDrawRange(0, U.uLoose.value === 1 ? STAY : N); // afterwards only the dust that stays is drawn
+              group.position.y = BASE_Y - (flat.on ? flat.sink(flat.f) : 0);
               U.uIn.value = reducedMotion ? 1 : smoothstep(0, 2.6, t - start);
               const wind = Math.max(0, Math.min(1, (p - 0.026) / 0.078));
               U.uWind.value = wind;
               U.uScatter.value = Math.max(0, Math.min(1, (p - 0.150) / 0.063));
               if (!reducedMotion) turn += dt * (0.16 + 0.5 * wind * (1 - wind) * 4 + Math.min(2.4, Math.abs(scrollVelocity) * 260) * wind);
               U.uTurn.value = turn + wind * 0.9;
-              veil.visible = wind < 0.59;
+              veil.visible = wind < 0.59 && U.uLoose.value < 0.7;
               smoke.visible = wind > 0.6 && U.uScatter.value < 0.56;
 
               // the hand on the mesh: where the ray through the cursor meets the ground
               const on = reducedMotion ? 0 : mousePresence;
-              dirv.set(curMouseX, -curMouseY, 0.5).unproject(camera).sub(camera.position).normalize();
-              const drop = camera.position.y - (BASE_Y - 2.4);
+              dirv.set(curMouseX - U.uSlide.value.x, -curMouseY - U.uSlide.value.y, 0.5).unproject(camera).sub(camera.position).normalize();
+              const drop = camera.position.y - (group.position.y - 2.4);
               const reach = dirv.y < -0.02 ? Math.min(26, drop / -dirv.y) : 26;
               hit.copy(camera.position).addScaledVector(dirv, reach);
               handOn = damp(handOn, on * (dirv.y < 0.06 ? 1 : 0.25), 4, dt);
@@ -4264,7 +5268,8 @@
           currentScroll = reducedMotion ? targetScroll : damp(currentScroll, targetScroll, 6.0, safeDt);
           scrollVelocity = currentScroll - prev;
 
-          worldMix = reducedMotion ? worldTargetMix : damp(worldMix, worldTargetMix, 6.8, safeDt);
+          if (flat.on) worldMix = flat.ink(worldBackdropMat.uniforms, worldTargetMix);
+          else { worldMix = reducedMotion ? worldTargetMix : damp(worldMix, worldTargetMix, 6.8, safeDt); worldBackdropMat.uniforms.uInk.value = -1; }
           if (Math.abs(worldMix - worldTargetMix) < 0.001) worldMix = worldTargetMix;
 
           const targetCarousel = activeProjectIdx + carouselDragOffset;
@@ -4279,11 +5284,15 @@
           mouseVelY = mouseVelY * velDecay + (-(curMouseY - prevMouseY)) * 0.72;
           mousePresence = damp(mousePresence, mouseOnScreen ? 1 : 0, 5.2, safeDt);
 
+          if (flat.on) {
+            flat.f = reducedMotion ? flat.target : damp(flat.f, flat.target, 7.0, safeDt);
+            currentScroll = scrollVelocity = 0; // the story waits at its beginning
+          }
           const p = currentScroll;
           syncOverlays(p);
 
           // 2) Exact Straight-Line Camera -> ONE Subtle 34° Sweeping Turn after Berlin -> Straight Wing 2
-          const camS = sampleTrackS(p);
+          const camS = flat.on ? 0 : sampleTrackS(p);
           evalTrack(camS, rigBasePos, rigForward, rigRight);
 
           if (p < 0.175) {
@@ -4291,6 +5300,13 @@
           } else {
             // Anticipate the subtle turn smoothly by looking 14.5 units ahead along the exact track
             evalTrack(Math.min(S_MAX + 24, camS + 14.5), rigBaseLook);
+          }
+
+          // 2D: straight down instead of forward. The dust drifts by more slowly than the page.
+          const sink = flat.on ? flat.sink(flat.f) : 0;
+          if (flat.on) {
+            rigBaseLook.y -= sink;
+            rigBasePos.y -= sink;
           }
 
           // Subtle gentle upward lift only in the final white ascent
@@ -4305,6 +5321,11 @@
             const pullback = (0.85 - asp) * (p < 0.19 ? 6.6 : 3.2);
             rigBasePos.addScaledVector(rigForward, -pullback);
           }
+
+          flat.loop = true;
+          if (flat.on) flat.move(flat.f);
+          const thick = flat.on ? smoothstep(0.05, 0.9, flat.f) : 0;
+          flatDust.forEach((d) => { d.visible = thick > 0; d.material.uniforms.uFogScale.value = 0.8 + 30 * Math.pow(1 - thick, 3); });
 
           // 4) Responsive Mouse Camera Parallax (kept gentle & alive!) + Subtle Breathing
           if (!reducedMotion) {
@@ -4469,7 +5490,7 @@
 
           worldFloatGroup.visible = worldMix > 0.01;
           if (worldFloatGroup.visible) {
-            const frameAlpha = smoothstep(0.18, 0.88, worldMix);
+            const frameAlpha = smoothstep(flat.on ? 0.85 : 0.18, flat.on ? 1 : 0.88, worldMix);
             for (let i = 0; i < worldFloatPortals.length; i++) {
               const wp = worldFloatPortals[i];
               const driftY = reducedMotion ? 0 : Math.sin(t * 0.42 + wp.phase) * 0.14;
@@ -4614,7 +5635,7 @@
       }
 
       const boot = () => {
-        if (!startThree()) start2DFallback();
+        if (!startThree()) { document.body.classList.add('no-gl'); flat.set(true); start2DFallback(); }
       };
       if (document.readyState === 'loading') {
         window.addEventListener('DOMContentLoaded', boot, { once: true });
